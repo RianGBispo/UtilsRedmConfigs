@@ -1,0 +1,6297 @@
+{
+  "success": true,
+  "items": [
+    {
+      "spawn": "magia_4",
+      "label": "A Marca"
+    },
+    {
+      "spawn": "magia_45",
+      "label": "A Voz da Entidade"
+    },
+    {
+      "spawn": "acaidamamae",
+      "label": "Açai da Mamãe"
+    },
+    {
+      "spawn": "bandeiradeacampamento",
+      "label": "Acampamento Ilegal"
+    },
+    {
+      "spawn": "Na8",
+      "label": "Acessório de escudo e lança"
+    },
+    {
+      "spawn": "Na7",
+      "label": "Acessório Tomahawk antigo"
+    },
+    {
+      "spawn": "lrgmouthbass_c",
+      "label": "Achigã"
+    },
+    {
+      "spawn": "smllmouthbass_c",
+      "label": "Achigã-boca-pequena"
+    },
+    {
+      "spawn": "acid56",
+      "label": "acid56"
+    },
+    {
+      "spawn": "acucar",
+      "label": "Açúcar"
+    },
+    {
+      "spawn": "espadacigana_by_lilica",
+      "label": "Adaga Cigana"
+    },
+    {
+      "spawn": "adubo",
+      "label": "Adubo"
+    },
+    {
+      "spawn": "magia_109",
+      "label": "Aeris"
+    },
+    {
+      "spawn": "conjuntoagatanegra",
+      "label": "Ágata Negra"
+    },
+    {
+      "spawn": "water",
+      "label": "Água"
+    },
+    {
+      "spawn": "aguagaseificada",
+      "label": "Água Gaseificada"
+    },
+    {
+      "spawn": "petwater",
+      "label": "Água para Pets"
+    },
+    {
+      "spawn": "aguaautocura",
+      "label": "aguaautocura"
+    },
+    {
+      "spawn": "aguabenta",
+      "label": "aguabenta"
+    },
+    {
+      "spawn": "alavancaderepetidora",
+      "label": "Alavanca de Repetidora"
+    },
+    {
+      "spawn": "alavancaderifle",
+      "label": "Alavanca de Rifle"
+    },
+    {
+      "spawn": "alcadecouro",
+      "label": "Alça de Couro"
+    },
+    {
+      "spawn": "alcoolartesanal",
+      "label": "Álcool Artesanal"
+    },
+    {
+      "spawn": "alcoolindustrial",
+      "label": "Álcool Industrial"
+    },
+    {
+      "spawn": "magia_167",
+      "label": "Alfa Branco"
+    },
+    {
+      "spawn": "magia_177",
+      "label": "Alfa Cinza"
+    },
+    {
+      "spawn": "magia_181",
+      "label": "Alfa Deserto"
+    },
+    {
+      "spawn": "magia_162",
+      "label": "Alfa Negro"
+    },
+    {
+      "spawn": "magia_172",
+      "label": "Alfa Vermelho"
+    },
+    {
+      "spawn": "alfabege",
+      "label": "alfabege"
+    },
+    {
+      "spawn": "alfacinza",
+      "label": "alfacinza"
+    },
+    {
+      "spawn": "handcuffs",
+      "label": "Algemas"
+    },
+    {
+      "spawn": "Cotton",
+      "label": "Algodão"
+    },
+    {
+      "spawn": "algodao",
+      "label": "Algodão"
+    },
+    {
+      "spawn": "algodaodoce",
+      "label": "Algodão Doce"
+    },
+    {
+      "spawn": "Crows_Garlic",
+      "label": "Alho Selvagem"
+    },
+    {
+      "spawn": "aliancadecasamentoEV",
+      "label": "aliancadecasamentoEV"
+    },
+    {
+      "spawn": "horsearrow",
+      "label": "Aljava de Cavalo"
+    },
+    {
+      "spawn": "Na1",
+      "label": "Aljava Lateral"
+    },
+    {
+      "spawn": "Na2",
+      "label": "Aljavas Costas"
+    },
+    {
+      "spawn": "conjuntoallblack",
+      "label": "All Black"
+    },
+    {
+      "spawn": "alua",
+      "label": "alua"
+    },
+    {
+      "spawn": "magia_42",
+      "label": "Alucinação dos Ursos"
+    },
+    {
+      "spawn": "alvara_empresa",
+      "label": "Alvara de Funcionamento"
+    },
+    {
+      "spawn": "conjuntoambar",
+      "label": "Âmbar"
+    },
+    {
+      "spawn": "Creekplum",
+      "label": "Ameixa do Riacho"
+    },
+    {
+      "spawn": "amidovegetal",
+      "label": "Amido Vegetal"
+    },
+    {
+      "spawn": "Black_Berry",
+      "label": "Amora"
+    },
+    {
+      "spawn": "conjuntoanastacia",
+      "label": "Anastácia"
+    },
+    {
+      "spawn": "saber01",
+      "label": "Ancient Saber"
+    },
+    {
+      "spawn": "aneldeouro",
+      "label": "Anel de Ouro"
+    },
+    {
+      "spawn": "anelderubi",
+      "label": "Anel de Rubi"
+    },
+    {
+      "spawn": "anelarcano",
+      "label": "anelarcano"
+    },
+    {
+      "spawn": "antibiotic",
+      "label": "Antibiótico"
+    },
+    {
+      "spawn": "antipoison",
+      "label": "Antídoto de Cobra"
+    },
+    {
+      "spawn": "apito_animais",
+      "label": "Apito de Animais"
+    },
+    {
+      "spawn": "apito_feras",
+      "label": "Apito de Feras"
+    },
+    {
+      "spawn": "apito_jacare",
+      "label": "Apito de Jacaré"
+    },
+    {
+      "spawn": "apito_passaros",
+      "label": "Apito de Pássaros"
+    },
+    {
+      "spawn": "magia_111",
+      "label": "Aprisionamento Glacial"
+    },
+    {
+      "spawn": "arado",
+      "label": "Arado"
+    },
+    {
+      "spawn": "magia_38",
+      "label": "Arco Celestial"
+    },
+    {
+      "spawn": "arcoelfico_by_lilica",
+      "label": "Arco Druida"
+    },
+    {
+      "spawn": "WEAPON_BOW_IMPROVED",
+      "label": "Arco Melhorado"
+    },
+    {
+      "spawn": "WEAPON_BOW",
+      "label": "Arco Normal"
+    },
+    {
+      "spawn": "WEAPON_BOW_VIKING",
+      "label": "Arco Viking"
+    },
+    {
+      "spawn": "WEAPON_BOW_IMPROVED_VIKING",
+      "label": "Arco Viking Melhorado"
+    },
+    {
+      "spawn": "magia_114",
+      "label": "Área Venenosa"
+    },
+    {
+      "spawn": "areavenenosa",
+      "label": "areavenenosa"
+    },
+    {
+      "spawn": "areia",
+      "label": "Areia"
+    },
+    {
+      "spawn": "areiarefinada",
+      "label": "Areia Refinada"
+    },
+    {
+      "spawn": "armakunai_by_lilica",
+      "label": "armakunai_by_lilica"
+    },
+    {
+      "spawn": "Rice",
+      "label": "Arroz"
+    },
+    {
+      "spawn": "arrozcurado",
+      "label": "Arroz Curado"
+    },
+    {
+      "spawn": "arrozdoce",
+      "label": "Arroz Doce"
+    },
+    {
+      "spawn": "arrozjapones",
+      "label": "Arroz Japones"
+    },
+    {
+      "spawn": "magia_52",
+      "label": "Aura do Solo"
+    },
+    {
+      "spawn": "magia_118",
+      "label": "Baba Yaga Ancestral"
+    },
+    {
+      "spawn": "balaartesanal",
+      "label": "Bala Artesanal"
+    },
+    {
+      "spawn": "wateringcan",
+      "label": "Balde de Água"
+    },
+    {
+      "spawn": "mud_bucket_full2",
+      "label": "Balde de Lama Cheio"
+    },
+    {
+      "spawn": "empty_mud_bucket2",
+      "label": "Balde de Lama Vazio"
+    },
+    {
+      "spawn": "wateringcan_empty",
+      "label": "Balde Vazio"
+    },
+    {
+      "spawn": "balinha1",
+      "label": "balinha1"
+    },
+    {
+      "spawn": "balinha2",
+      "label": "balinha2"
+    },
+    {
+      "spawn": "balinha3",
+      "label": "balinha3"
+    },
+    {
+      "spawn": "Bamboo",
+      "label": "Bambu"
+    },
+    {
+      "spawn": "bandage",
+      "label": "Bandagem"
+    },
+    {
+      "spawn": "bandage2",
+      "label": "Bandagem Indígena"
+    },
+    {
+      "spawn": "horseflag",
+      "label": "Bandeira de Cavalo"
+    },
+    {
+      "spawn": "banjo2",
+      "label": "Banjo"
+    },
+    {
+      "spawn": "conjuntobaronesa",
+      "label": "Baronesa"
+    },
+    {
+      "spawn": "bat01",
+      "label": "Baseball Bat"
+    },
+    {
+      "spawn": "bat02",
+      "label": "Baseball Bat with nails"
+    },
+    {
+      "spawn": "Potato",
+      "label": "Batata"
+    },
+    {
+      "spawn": "batatarecheada",
+      "label": "Batata Recheada"
+    },
+    {
+      "spawn": "goldpan",
+      "label": "Bateia de Ouro"
+    },
+    {
+      "spawn": "batidadeframboesa",
+      "label": "Batida de Framboesa"
+    },
+    {
+      "spawn": "batomgourmet",
+      "label": "Baton Gourmet"
+    },
+    {
+      "spawn": "baunilha",
+      "label": "Baunilha"
+    },
+    {
+      "spawn": "conjuntobege",
+      "label": "Bege"
+    },
+    {
+      "spawn": "magia_95",
+      "label": "Beijo do Vampiro"
+    },
+    {
+      "spawn": "conjuntobella",
+      "label": "Bella"
+    },
+    {
+      "spawn": "bencaoslepnir",
+      "label": "Benção de Sleipnir"
+    },
+    {
+      "spawn": "candycanerosa_by_lilica",
+      "label": "Bengala de Natal Rosa"
+    },
+    {
+      "spawn": "candycaneverde_by_lilica",
+      "label": "Bengala de Natal Verde"
+    },
+    {
+      "spawn": "candycane_by_lilica",
+      "label": "Bengala de Natal Vermelha"
+    },
+    {
+      "spawn": "magia_168",
+      "label": "Beta Branco"
+    },
+    {
+      "spawn": "magia_178",
+      "label": "Beta Cinza"
+    },
+    {
+      "spawn": "magia_182",
+      "label": "Beta Deserto"
+    },
+    {
+      "spawn": "magia_163",
+      "label": "Beta Negro"
+    },
+    {
+      "spawn": "magia_173",
+      "label": "Beta Vermelho"
+    },
+    {
+      "spawn": "betabege",
+      "label": "betabege"
+    },
+    {
+      "spawn": "betacinza",
+      "label": "betacinza"
+    },
+    {
+      "spawn": "conjuntobianca",
+      "label": "Bianca"
+    },
+    {
+      "spawn": "boobyb",
+      "label": "Bico de Atobá"
+    },
+    {
+      "spawn": "quailb",
+      "label": "Bico de Codorna"
+    },
+    {
+      "spawn": "rspoonb",
+      "label": "Bico de Colhereiro"
+    },
+    {
+      "spawn": "kcondorb",
+      "label": "Bico de Condor"
+    },
+    {
+      "spawn": "bbirdb",
+      "label": "Bico de Cormorão"
+    },
+    {
+      "spawn": "ravenc",
+      "label": "Bico de Corvo"
+    },
+    {
+      "spawn": "peasantb",
+      "label": "Bico de Faisão"
+    },
+    {
+      "spawn": "seagullb",
+      "label": "Bico de Gaivota"
+    },
+    {
+      "spawn": "gooseb",
+      "label": "Bico de Ganso"
+    },
+    {
+      "spawn": "egretb",
+      "label": "Bico de Garça"
+    },
+    {
+      "spawn": "kbirdb",
+      "label": "Bico de Garça-azul"
+    },
+    {
+      "spawn": "darub",
+      "label": "Bico de Grua"
+    },
+    {
+      "spawn": "loonb",
+      "label": "Bico de Mobelha-grande"
+    },
+    {
+      "spawn": "bparrotb",
+      "label": "Bico de Papagaio"
+    },
+    {
+      "spawn": "pelicanb",
+      "label": "Bico de Pelicano"
+    },
+    {
+      "spawn": "turkeyb",
+      "label": "Bico de Peru"
+    },
+    {
+      "spawn": "prairib",
+      "label": "Bico de Tetraz"
+    },
+    {
+      "spawn": "condorb",
+      "label": "Bico de Urubu"
+    },
+    {
+      "spawn": "bifeacebolado",
+      "label": "Bife Acebolado"
+    },
+    {
+      "spawn": "knife01",
+      "label": "Big Knife"
+    },
+    {
+      "spawn": "pan02",
+      "label": "Big Pan"
+    },
+    {
+      "spawn": "WEAPON_KIT_BINOCULARS_IMPROVED",
+      "label": "Binóculos Profissional"
+    },
+    {
+      "spawn": "biscoito",
+      "label": "Biscoito"
+    },
+    {
+      "spawn": "biscoitodavovo",
+      "label": "Biscoito da Vovó"
+    },
+    {
+      "spawn": "bisteca",
+      "label": "Bisteca"
+    },
+    {
+      "spawn": "bluegill_c",
+      "label": "Blue Gill"
+    },
+    {
+      "spawn": "bluegill2_c",
+      "label": "Blue Gill Grande"
+    },
+    {
+      "spawn": "blushgourmet",
+      "label": "Blush Gourmet"
+    },
+    {
+      "spawn": "boanoitecinderela",
+      "label": "Boa Noite Cinderela"
+    },
+    {
+      "spawn": "goat_male",
+      "label": "Bode"
+    },
+    {
+      "spawn": "BoladeCristal",
+      "label": "Bola de Cristal"
+    },
+    {
+      "spawn": "WEAPON_THROWN_BOLAS",
+      "label": "Boleadeira"
+    },
+    {
+      "spawn": "bolodechocolate",
+      "label": "Bolo de Chocolate"
+    },
+    {
+      "spawn": "horsebag1",
+      "label": "Bolsa de Sela"
+    },
+    {
+      "spawn": "bombomdechocolate",
+      "label": "Bombom de Chocolate"
+    },
+    {
+      "spawn": "club06",
+      "label": "Bone Club"
+    },
+    {
+      "spawn": "conjuntobordo",
+      "label": "Bordô"
+    },
+    {
+      "spawn": "bossvking2",
+      "label": "bossvking2"
+    },
+    {
+      "spawn": "bourbon",
+      "label": "Bourbon"
+    },
+    {
+      "spawn": "boxing1",
+      "label": "boxing1"
+    },
+    {
+      "spawn": "boxing2",
+      "label": "boxing2"
+    },
+    {
+      "spawn": "boxing3",
+      "label": "boxing3"
+    },
+    {
+      "spawn": "boxing4",
+      "label": "boxing4"
+    },
+    {
+      "spawn": "boxing5",
+      "label": "boxing5"
+    },
+    {
+      "spawn": "broadebatata",
+      "label": "Broa de Batata"
+    },
+    {
+      "spawn": "bouquet2",
+      "label": "Buquê de Rosas"
+    },
+    {
+      "spawn": "bouquet",
+      "label": "Buquê de Tulipas"
+    },
+    {
+      "spawn": "cleaver01",
+      "label": "Butcher Cleaver"
+    },
+    {
+      "spawn": "pumpkin_head",
+      "label": "Cabeça de Abobora"
+    },
+    {
+      "spawn": "goathead",
+      "label": "Cabeça de Cabra"
+    },
+    {
+      "spawn": "sheephead",
+      "label": "Cabeça de Ovelha"
+    },
+    {
+      "spawn": "cabelo",
+      "label": "Cabelo"
+    },
+    {
+      "spawn": "caboderevolver",
+      "label": "Cabo de Revólver"
+    },
+    {
+      "spawn": "caboderifle",
+      "label": "Cabo de Rifle"
+    },
+    {
+      "spawn": "cabodeshotgun",
+      "label": "Cabo de Shotgun"
+    },
+    {
+      "spawn": "goat_female",
+      "label": "Cabra"
+    },
+    {
+      "spawn": "conjuntocacadora",
+      "label": "Caçadora"
+    },
+    {
+      "spawn": "Cocoa",
+      "label": "Cacau"
+    },
+    {
+      "spawn": "cacauempo",
+      "label": "Cacau em Pó"
+    },
+    {
+      "spawn": "Na4",
+      "label": "Cachimbo da paz"
+    },
+    {
+      "spawn": "cachimboaprimorado",
+      "label": "Cachimbo da Paz Aprimorado"
+    },
+    {
+      "spawn": "cafe",
+      "label": "Café"
+    },
+    {
+      "spawn": "Coffee",
+      "label": "Café"
+    },
+    {
+      "spawn": "cafecigano",
+      "label": "Café Cigano"
+    },
+    {
+      "spawn": "cafecomleite",
+      "label": "Café com Leite"
+    },
+    {
+      "spawn": "caixacolorado01",
+      "label": "Caixa Colorado"
+    },
+    {
+      "spawn": "caixadasorte",
+      "label": "Caixa da Sorte"
+    },
+    {
+      "spawn": "caixadealgodao",
+      "label": "Caixa de algodão"
+    },
+    {
+      "spawn": "caixadearmainicial",
+      "label": "Caixa de Armas Iniciais"
+    },
+    {
+      "spawn": "caixadearmasmedianas",
+      "label": "Caixa de Armas Medianas"
+    },
+    {
+      "spawn": "caixadearmasmedievais",
+      "label": "Caixa de Armas Medievais"
+    },
+    {
+      "spawn": "caixadearmaprofissional",
+      "label": "Caixa de Armas Profissionais"
+    },
+    {
+      "spawn": "caixakids",
+      "label": "Caixa de Brinquedos"
+    },
+    {
+      "spawn": "caixadeescudos",
+      "label": "Caixa de Escudos Medievais"
+    },
+    {
+      "spawn": "caixadeferramenta",
+      "label": "Caixa de Ferramentas"
+    },
+    {
+      "spawn": "petbox",
+      "label": "Caixa Pet"
+    },
+    {
+      "spawn": "caixinhadejujuba",
+      "label": "Caixinha de Jujuba"
+    },
+    {
+      "spawn": "caixotedecontrabando",
+      "label": "Caixote de Contrabando"
+    },
+    {
+      "spawn": "caixotedemadeira",
+      "label": "Caixote de Madeira"
+    },
+    {
+      "spawn": "caldeirao",
+      "label": "Caldeirão"
+    },
+    {
+      "spawn": "caldodecana",
+      "label": "Caldo de Cana"
+    },
+    {
+      "spawn": "WEAPON_KIT_CAMERA_ADVANCED",
+      "label": "Câmera Fotográfica"
+    },
+    {
+      "spawn": "conjuntocamurca",
+      "label": "Camurça"
+    },
+    {
+      "spawn": "Sugar",
+      "label": "Cana-de-Açúcar"
+    },
+    {
+      "spawn": "canoderepetidora",
+      "label": "Cano de Repetidora"
+    },
+    {
+      "spawn": "canoderevolver",
+      "label": "Cano de Revólver"
+    },
+    {
+      "spawn": "canoderifle",
+      "label": "Cano de Rifle"
+    },
+    {
+      "spawn": "canoduplodeshotgun",
+      "label": "Cano Duplo de Shotgun"
+    },
+    {
+      "spawn": "cappuccino",
+      "label": "Cappuccino"
+    },
+    {
+      "spawn": "capsula",
+      "label": "Cápsula"
+    },
+    {
+      "spawn": "capsulademetal",
+      "label": "Cápsula de Metal"
+    },
+    {
+      "spawn": "hood",
+      "label": "Capuz"
+    },
+    {
+      "spawn": "capuzninja",
+      "label": "Capuz Ninja"
+    },
+    {
+      "spawn": "cardinal_c",
+      "label": "Cardinal"
+    },
+    {
+      "spawn": "carimbomexicano",
+      "label": "Carimbo Mexicano"
+    },
+    {
+      "spawn": "carneassada",
+      "label": "Carne Assada"
+    },
+    {
+      "spawn": "carnedeave",
+      "label": "Carne de Ave"
+    },
+    {
+      "spawn": "carnedeaveenlatada",
+      "label": "Carne de Ave Enlatada"
+    },
+    {
+      "spawn": "carnedecordeiro",
+      "label": "Carne de Carneiro"
+    },
+    {
+      "spawn": "carnedelobo",
+      "label": "Carne de Lobo"
+    },
+    {
+      "spawn": "carnedepeixe",
+      "label": "Carne de Peixe"
+    },
+    {
+      "spawn": "carnedepeixeenlatada",
+      "label": "Carne de Peixe Enlatada"
+    },
+    {
+      "spawn": "carnedeporco",
+      "label": "Carne de Porco"
+    },
+    {
+      "spawn": "carneexotica",
+      "label": "Carne Exótica"
+    },
+    {
+      "spawn": "carnemoida",
+      "label": "Carne Moída"
+    },
+    {
+      "spawn": "carneseca",
+      "label": "Carne Seca"
+    },
+    {
+      "spawn": "carnevermelha",
+      "label": "Carne Vermelha"
+    },
+    {
+      "spawn": "sheep_male",
+      "label": "Carneiro"
+    },
+    {
+      "spawn": "carrinhodemao",
+      "label": "Carrinho de Mão"
+    },
+    {
+      "spawn": "cartadecolecao",
+      "label": "Carta de Coleção"
+    },
+    {
+      "spawn": "cartazdeposte",
+      "label": "Cartaz de Poste"
+    },
+    {
+      "spawn": "carteira_secundaria",
+      "label": "Carteira de Trabalho"
+    },
+    {
+      "spawn": "carteira_trabalho_doc",
+      "label": "Carteira de Trabalho"
+    },
+    {
+      "spawn": "carteira_juridica",
+      "label": "Carteira Juridica"
+    },
+    {
+      "spawn": "carteira_medica",
+      "label": "Carteira Medica"
+    },
+    {
+      "spawn": "carteira_policial",
+      "label": "Carteira Policial"
+    },
+    {
+      "spawn": "carvaovegetal",
+      "label": "Carvão Vegetal"
+    },
+    {
+      "spawn": "cascalho",
+      "label": "Cascalho"
+    },
+    {
+      "spawn": "turtleshell",
+      "label": "Casco de Tartaruga"
+    },
+    {
+      "spawn": "conjuntocassie",
+      "label": "Cassie"
+    },
+    {
+      "spawn": "magia_90",
+      "label": "Castor Ancestral"
+    },
+    {
+      "spawn": "catalisadordeminerio",
+      "label": "Catalisador de Minério"
+    },
+    {
+      "spawn": "cavalinho_by_lilica",
+      "label": "Cavalinho"
+    },
+    {
+      "spawn": "caviar",
+      "label": "Caviar"
+    },
+    {
+      "spawn": "celulose",
+      "label": "Celulose"
+    },
+    {
+      "spawn": "Carrots",
+      "label": "Cenoura"
+    },
+    {
+      "spawn": "Wild_Carrot",
+      "label": "Cenoura Selvagem"
+    },
+    {
+      "spawn": "cera",
+      "label": "Cera"
+    },
+    {
+      "spawn": "certidaodeadocao",
+      "label": "Certidão de Adoção"
+    },
+    {
+      "spawn": "certidaodecasamento",
+      "label": "Certidão de Casamento"
+    },
+    {
+      "spawn": "certidao_divorcio",
+      "label": "Certidao de Divorcio"
+    },
+    {
+      "spawn": "certidao_obito",
+      "label": "Certidao de Obito"
+    },
+    {
+      "spawn": "cerveja",
+      "label": "Cerveja"
+    },
+    {
+      "spawn": "cervejacoronha",
+      "label": "Cerveja Coronha"
+    },
+    {
+      "spawn": "cervejaviking",
+      "label": "Cerveja Viking"
+    },
+    {
+      "spawn": "magia_57",
+      "label": "Cervo Branco"
+    },
+    {
+      "spawn": "magia_141",
+      "label": "Cervo Espectral"
+    },
+    {
+      "spawn": "cedrolua_by_lilica",
+      "label": "Cetro da Lua"
+    },
+    {
+      "spawn": "cedrosol_by_lilica",
+      "label": "Cetro do Sol"
+    },
+    {
+      "spawn": "chadaluacigana",
+      "label": "Chá da Lua Cigana"
+    },
+    {
+      "spawn": "peyote",
+      "label": "Chá de Cipó"
+    },
+    {
+      "spawn": "chaflorido",
+      "label": "Chá Florido"
+    },
+    {
+      "spawn": "chamate",
+      "label": "Chá Mate"
+    },
+    {
+      "spawn": "cha",
+      "label": "Chá verde"
+    },
+    {
+      "spawn": "magia_67",
+      "label": "Chama Simples"
+    },
+    {
+      "spawn": "charuto",
+      "label": "Charuto"
+    },
+    {
+      "spawn": "charutocubano",
+      "label": "Charuto Cubano"
+    },
+    {
+      "spawn": "handcuffkey",
+      "label": "Chave de Algemas"
+    },
+    {
+      "spawn": "mooseantler",
+      "label": "Chifre de Alce"
+    },
+    {
+      "spawn": "legmooseantler",
+      "label": "Chifre de Alce Lendário"
+    },
+    {
+      "spawn": "pronghornh",
+      "label": "Chifre de Antilocapra"
+    },
+    {
+      "spawn": "bisonhorn",
+      "label": "Chifre de Bisão"
+    },
+    {
+      "spawn": "legbisonhorn",
+      "label": "Chifre de Bisão Lendário"
+    },
+    {
+      "spawn": "ramhorn",
+      "label": "Chifre de Bode"
+    },
+    {
+      "spawn": "legendbuckantler",
+      "label": "Chifre de Cervo Lendário"
+    },
+    {
+      "spawn": "chifredetouro",
+      "label": "Chifre de Touro"
+    },
+    {
+      "spawn": "bullhorn",
+      "label": "Chifre de Touro"
+    },
+    {
+      "spawn": "oxhorn",
+      "label": "Chifre de Touro Angus"
+    },
+    {
+      "spawn": "elkantler",
+      "label": "Chifre de Uapiti"
+    },
+    {
+      "spawn": "legelkantler",
+      "label": "Chifre de Uapiti Lendário"
+    },
+    {
+      "spawn": "cowh",
+      "label": "Chifre de Vaca"
+    },
+    {
+      "spawn": "buckantler",
+      "label": "Chifre de Veado"
+    },
+    {
+      "spawn": "chile",
+      "label": "Chile"
+    },
+    {
+      "spawn": "chimarrao",
+      "label": "Chimarrão"
+    },
+    {
+      "spawn": "chocolatecombaunilha",
+      "label": "Chocolate com Baunilha"
+    },
+    {
+      "spawn": "chocolatequente",
+      "label": "Chocolate Quente"
+    },
+    {
+      "spawn": "chupchup",
+      "label": "Chup Chup do Bryan"
+    },
+    {
+      "spawn": "churrasco",
+      "label": "Churrasco"
+    },
+    {
+      "spawn": "cidra",
+      "label": "Cidra"
+    },
+    {
+      "spawn": "cigarro",
+      "label": "Cigarro"
+    },
+    {
+      "spawn": "cigarrodemaconha",
+      "label": "Cigarro de Maconha"
+    },
+    {
+      "spawn": "cilindroderevolver",
+      "label": "Cilindro de Revólver"
+    },
+    {
+      "spawn": "cinzavegetal",
+      "label": "Cinza Vegetal"
+    },
+    {
+      "spawn": "magia_16",
+      "label": "Círculo de Fogo"
+    },
+    {
+      "spawn": "clamp01",
+      "label": "Clamp"
+    },
+    {
+      "spawn": "clericot",
+      "label": "Clericot"
+    },
+    {
+      "spawn": "clone1",
+      "label": "clone1"
+    },
+    {
+      "spawn": "club01",
+      "label": "club"
+    },
+    {
+      "spawn": "coador",
+      "label": "Coador"
+    },
+    {
+      "spawn": "magia_84",
+      "label": "Cobra Ancestral"
+    },
+    {
+      "spawn": "magia_85",
+      "label": "Cobra Lilith"
+    },
+    {
+      "spawn": "magia_78",
+      "label": "Cobralis"
+    },
+    {
+      "spawn": "cocacola",
+      "label": "Coca Cola"
+    },
+    {
+      "spawn": "cocaina2",
+      "label": "Cocaína 2"
+    },
+    {
+      "spawn": "Headdress1",
+      "label": "Cocar 1"
+    },
+    {
+      "spawn": "Headband1",
+      "label": "Cocar 1 (Sagrado)"
+    },
+    {
+      "spawn": "Headdress2",
+      "label": "Cocar 2"
+    },
+    {
+      "spawn": "Headband2",
+      "label": "Cocar 2 (Sagrado)"
+    },
+    {
+      "spawn": "Headdress3",
+      "label": "Cocar 3"
+    },
+    {
+      "spawn": "Headband3",
+      "label": "Cocar 3 (Sagrado)"
+    },
+    {
+      "spawn": "Headdress4",
+      "label": "Cocar 4"
+    },
+    {
+      "spawn": "Headband4",
+      "label": "Cocar 4 (Sagrado)"
+    },
+    {
+      "spawn": "Headdress5",
+      "label": "Cocar 5"
+    },
+    {
+      "spawn": "Headdress6",
+      "label": "Cocar 6"
+    },
+    {
+      "spawn": "native_hat_long_blue",
+      "label": "Cocar de Chefe Azul"
+    },
+    {
+      "spawn": "native_hat_long_brown",
+      "label": "Cocar de Chefe Marrom"
+    },
+    {
+      "spawn": "native_hat_long_green",
+      "label": "Cocar de Chefe Verde"
+    },
+    {
+      "spawn": "native_hat_long_red",
+      "label": "Cocar de Chefe Vermelho"
+    },
+    {
+      "spawn": "native_hat01_blue",
+      "label": "Cocar Nativo 01 Azul"
+    },
+    {
+      "spawn": "native_hat01_green",
+      "label": "Cocar Nativo 01 Verde"
+    },
+    {
+      "spawn": "native_hat01_red",
+      "label": "Cocar Nativo 01 Vermelho"
+    },
+    {
+      "spawn": "native_hat02",
+      "label": "Cocar Nativo 02"
+    },
+    {
+      "spawn": "native_hat03",
+      "label": "Cocar Nativo 03"
+    },
+    {
+      "spawn": "native_hat04",
+      "label": "Cocar Nativo 04"
+    },
+    {
+      "spawn": "native_hat05",
+      "label": "Cocar Nativo 05"
+    },
+    {
+      "spawn": "native_hat06",
+      "label": "Cocar Nativo 06"
+    },
+    {
+      "spawn": "native_hat07",
+      "label": "Cocar Nativo 07"
+    },
+    {
+      "spawn": "native_hat08",
+      "label": "Cocar Nativo 08"
+    },
+    {
+      "spawn": "native_hat09",
+      "label": "Cocar Nativo 09"
+    },
+    {
+      "spawn": "magia_136",
+      "label": "Coelho Espectral"
+    },
+    {
+      "spawn": "Bay_Bolete",
+      "label": "Cogumelo Bay Bolete"
+    },
+    {
+      "spawn": "Rams_Head",
+      "label": "Cogumelo Cabeça de Carneiro"
+    },
+    {
+      "spawn": "cola",
+      "label": "Cola"
+    },
+    {
+      "spawn": "colageno",
+      "label": "Colágeno"
+    },
+    {
+      "spawn": "colaresmeralda2",
+      "label": "Colar de Esmeralda"
+    },
+    {
+      "spawn": "magia_198",
+      "label": "Coletor de Essencias"
+    },
+    {
+      "spawn": "transformacaobless",
+      "label": "Conde Vloradeck"
+    },
+    {
+      "spawn": "conhaque",
+      "label": "Conhaque"
+    },
+    {
+      "spawn": "conjuntomorango",
+      "label": "Conjunto Morango"
+    },
+    {
+      "spawn": "conservadepimenta",
+      "label": "Conserva de Pimenta"
+    },
+    {
+      "spawn": "WEAPON_THROWN_MOLOTOV",
+      "label": "Coquetel Molotov"
+    },
+    {
+      "spawn": "deerheart",
+      "label": "Coração de Cervo"
+    },
+    {
+      "spawn": "chickenheart",
+      "label": "Coração de Galinha"
+    },
+    {
+      "spawn": "wolfheart",
+      "label": "Coração de Lobo"
+    },
+    {
+      "spawn": "crown1",
+      "label": "Coroa"
+    },
+    {
+      "spawn": "coronhaderepetidora",
+      "label": "Coronha de Repetidora"
+    },
+    {
+      "spawn": "corpodepistola",
+      "label": "Corpo de Pistola"
+    },
+    {
+      "spawn": "oriole2_c",
+      "label": "Corrupião-de-Baltimore"
+    },
+    {
+      "spawn": "magia_131",
+      "label": "Coruja Ancestral"
+    },
+    {
+      "spawn": "corujaancestral",
+      "label": "corujaancestral"
+    },
+    {
+      "spawn": "crow_c",
+      "label": "Corvo"
+    },
+    {
+      "spawn": "costeladeporcoassada",
+      "label": "Costela de Porco Assada"
+    },
+    {
+      "spawn": "courocurado",
+      "label": "Couro Curado"
+    },
+    {
+      "spawn": "courodemula",
+      "label": "Couro de Mula"
+    },
+    {
+      "spawn": "magia_88",
+      "label": "Coyote Ancestral"
+    },
+    {
+      "spawn": "crab_c",
+      "label": "Crab"
+    },
+    {
+      "spawn": "cranio",
+      "label": "Crânio"
+    },
+    {
+      "spawn": "cremedecafe",
+      "label": "Creme de Café"
+    },
+    {
+      "spawn": "cremedegalinha",
+      "label": "Creme de Galinha"
+    },
+    {
+      "spawn": "cremedeleite",
+      "label": "Creme de Leite"
+    },
+    {
+      "spawn": "cristal",
+      "label": "Cristal"
+    },
+    {
+      "spawn": "crowbar01",
+      "label": "Crowbar"
+    },
+    {
+      "spawn": "crucifixo",
+      "label": "crucifixo"
+    },
+    {
+      "spawn": "culturaljapones",
+      "label": "Cultural Japônes"
+    },
+    {
+      "spawn": "culturalmexicano",
+      "label": "Cultural Mexicano"
+    },
+    {
+      "spawn": "magia_160",
+      "label": "Cura do Sangue"
+    },
+    {
+      "spawn": "cutelo",
+      "label": "Cutelo de Açougue"
+    },
+    {
+      "spawn": "magia_53",
+      "label": "Dash"
+    },
+    {
+      "spawn": "dash2",
+      "label": "Dash Negro"
+    },
+    {
+      "spawn": "delineadorgourmet",
+      "label": "Delineador Gourmet"
+    },
+    {
+      "spawn": "dentedecobra",
+      "label": "Dente de Cobra"
+    },
+    {
+      "spawn": "dentedeouro",
+      "label": "Dente de Ouro"
+    },
+    {
+      "spawn": "turtlet",
+      "label": "Dente de Tartaruga"
+    },
+    {
+      "spawn": "beart",
+      "label": "Dente de Urso"
+    },
+    {
+      "spawn": "WEAPON_KIT_METAL_DETECTOR",
+      "label": "Detector de Metais"
+    },
+    {
+      "spawn": "magia_28",
+      "label": "Detonação"
+    },
+    {
+      "spawn": "diamantebruto",
+      "label": "Diamante Bruto"
+    },
+    {
+      "spawn": "WEAPON_THROWN_DYNAMITE",
+      "label": "Dinamite"
+    },
+    {
+      "spawn": "dinheirosujoestacao",
+      "label": "Dinheiro Sujo da Estação"
+    },
+    {
+      "spawn": "dinheirosujoigreja",
+      "label": "Dinheiro Sujo da Igreja"
+    },
+    {
+      "spawn": "dinheirosujomansao",
+      "label": "Dinheiro Sujo da Mansão"
+    },
+    {
+      "spawn": "dinheirosujopetrolifera",
+      "label": "Dinheiro Sujo da Petrolífera"
+    },
+    {
+      "spawn": "dinheirosujobanco",
+      "label": "Dinheiro Sujo do Banco"
+    },
+    {
+      "spawn": "dinheirosujoporto",
+      "label": "Dinheiro Sujo do Porto"
+    },
+    {
+      "spawn": "distintivo",
+      "label": "Distintivo"
+    },
+    {
+      "spawn": "distintivo2",
+      "label": "Distintivo Policial"
+    },
+    {
+      "spawn": "docebeijocigano",
+      "label": "Doce Beijo Cigano"
+    },
+    {
+      "spawn": "doceconquista",
+      "label": "Doce Conquista"
+    },
+    {
+      "spawn": "doceequino",
+      "label": "Doce Equino"
+    },
+    {
+      "spawn": "doll1",
+      "label": "doll1"
+    },
+    {
+      "spawn": "doll2",
+      "label": "doll2"
+    },
+    {
+      "spawn": "doll3",
+      "label": "doll3"
+    },
+    {
+      "spawn": "doll4",
+      "label": "doll4"
+    },
+    {
+      "spawn": "conjuntoduque",
+      "label": "Duque"
+    },
+    {
+      "spawn": "ears1",
+      "label": "ears1"
+    },
+    {
+      "spawn": "ears2",
+      "label": "ears2"
+    },
+    {
+      "spawn": "ears3",
+      "label": "ears3"
+    },
+    {
+      "spawn": "magia_133",
+      "label": "Egret Ancestral"
+    },
+    {
+      "spawn": "embalagem",
+      "label": "Embalagem"
+    },
+    {
+      "spawn": "energetico",
+      "label": "Energético"
+    },
+    {
+      "spawn": "energeticoequino",
+      "label": "Energético Equino"
+    },
+    {
+      "spawn": "ensopadodecarne",
+      "label": "Ensopado de Carne"
+    },
+    {
+      "spawn": "ensopadodonaufrago",
+      "label": "Ensopado do Naufrago"
+    },
+    {
+      "spawn": "magia_159",
+      "label": "Entidade Lupina"
+    },
+    {
+      "spawn": "envelope",
+      "label": "Envelope"
+    },
+    {
+      "spawn": "loveenvelope",
+      "label": "Envelope do Amor"
+    },
+    {
+      "spawn": "Bitter_Weed",
+      "label": "Erva Amarga"
+    },
+    {
+      "spawn": "Milk_Weed",
+      "label": "Erva-de-leite"
+    },
+    {
+      "spawn": "escama_rara",
+      "label": "Escama Rara"
+    },
+    {
+      "spawn": "horsebrush",
+      "label": "Escova de Cavalo"
+    },
+    {
+      "spawn": "escovaequina",
+      "label": "Escova Equina"
+    },
+    {
+      "spawn": "ny_espada_madeira",
+      "label": "Espada de Madeira"
+    },
+    {
+      "spawn": "espadaviking_by_lilica",
+      "label": "Espada Lupina"
+    },
+    {
+      "spawn": "sword04",
+      "label": "Espada Pirata"
+    },
+    {
+      "spawn": "WEAPON_MELEE_MACHETE_HORROR",
+      "label": "Espada Pirata Quebrada"
+    },
+    {
+      "spawn": "WEAPON_MELEE_BROKEN_SWORD",
+      "label": "Espada Quebrada Pirata"
+    },
+    {
+      "spawn": "espadadeferrofundido_by_lilica",
+      "label": "espadadeferrofundido_by_lilica"
+    },
+    {
+      "spawn": "espadaoriental_by_lilica",
+      "label": "espadaoriental_by_lilica"
+    },
+    {
+      "spawn": "espadapirata_by_lilica",
+      "label": "espadapirata_by_lilica"
+    },
+    {
+      "spawn": "espadaveriluminada_by_lilica",
+      "label": "espadaveriluminada_by_lilica"
+    },
+    {
+      "spawn": "espelhogourmet",
+      "label": "Espelho Gourmet"
+    },
+    {
+      "spawn": "esperma_de_peixe",
+      "label": "Esperma de Peixe"
+    },
+    {
+      "spawn": "espiritodafox",
+      "label": "espiritodafox"
+    },
+    {
+      "spawn": "espiritodapuminha",
+      "label": "espiritodapuminha"
+    },
+    {
+      "spawn": "espiritodobisao",
+      "label": "espiritodobisao"
+    },
+    {
+      "spawn": "espiritodocastor",
+      "label": "espiritodocastor"
+    },
+    {
+      "spawn": "espiritodocorvo",
+      "label": "espiritodocorvo"
+    },
+    {
+      "spawn": "espiritodocoyote",
+      "label": "espiritodocoyote"
+    },
+    {
+      "spawn": "espiritodoguaxinim",
+      "label": "espiritodoguaxinim"
+    },
+    {
+      "spawn": "espiritodopapagainho",
+      "label": "espiritodopapagainho"
+    },
+    {
+      "spawn": "espiritodotouro",
+      "label": "espiritodotouro"
+    },
+    {
+      "spawn": "espiritominipuma",
+      "label": "espiritominipuma"
+    },
+    {
+      "spawn": "sponge",
+      "label": "Esponja"
+    },
+    {
+      "spawn": "espumante",
+      "label": "Espumante"
+    },
+    {
+      "spawn": "chipmunk_c",
+      "label": "Esquilo"
+    },
+    {
+      "spawn": "squirrel_grey_c",
+      "label": "Esquilo Cinzento"
+    },
+    {
+      "spawn": "squirrel_black_c",
+      "label": "Esquilo Negro"
+    },
+    {
+      "spawn": "squirrel_red_c",
+      "label": "Esquilo Vermelho"
+    },
+    {
+      "spawn": "essenciademadeira",
+      "label": "Essência de Madeira"
+    },
+    {
+      "spawn": "essenciadetrigo",
+      "label": "Essência de Trigo"
+    },
+    {
+      "spawn": "stim",
+      "label": "Estimulante"
+    },
+    {
+      "spawn": "magia_50",
+      "label": "Estrondo Sônico"
+    },
+    {
+      "spawn": "magia_87",
+      "label": "Explosão de Sangue"
+    },
+    {
+      "spawn": "magia_19",
+      "label": "Explosão Rubra"
+    },
+    {
+      "spawn": "magia_20",
+      "label": "Explosão Sanguinea "
+    },
+    {
+      "spawn": "magia_32",
+      "label": "Explosão Viva"
+    },
+    {
+      "spawn": "explosao2",
+      "label": "explosao2"
+    },
+    {
+      "spawn": "WEAPON_THROWN_THROWING_KNIVES",
+      "label": "Faca de Arremesso"
+    },
+    {
+      "spawn": "WEAPON_MELEE_KNIFE",
+      "label": "Faca de esfolar"
+    },
+    {
+      "spawn": "fardodeleiteintegral",
+      "label": "Fardo de Leite Integral"
+    },
+    {
+      "spawn": "farinha",
+      "label": "Farinha"
+    },
+    {
+      "spawn": "farinhadetrigo",
+      "label": "Farinha de trigo"
+    },
+    {
+      "spawn": "favodemel",
+      "label": "Favo de Mel"
+    },
+    {
+      "spawn": "conjuntofazendeira",
+      "label": "Fazendeira"
+    },
+    {
+      "spawn": "fechodeshotgun",
+      "label": "Fecho de Shotgun"
+    },
+    {
+      "spawn": "Beans",
+      "label": "Feijão"
+    },
+    {
+      "spawn": "feijoada",
+      "label": "Feijoada"
+    },
+    {
+      "spawn": "femur",
+      "label": "Fêmur"
+    },
+    {
+      "spawn": "hay",
+      "label": "Feno"
+    },
+    {
+      "spawn": "fermento",
+      "label": "Fermento"
+    },
+    {
+      "spawn": "ferraduradeferro",
+      "label": "Ferradura de Ferro"
+    },
+    {
+      "spawn": "ferraduradeouro",
+      "label": "Ferradura de Ouro"
+    },
+    {
+      "spawn": "fezes_de_peixe",
+      "label": "Fezes de Peixe"
+    },
+    {
+      "spawn": "fibradela",
+      "label": "Fibra de Lã"
+    },
+    {
+      "spawn": "fibras",
+      "label": "Fibras"
+    },
+    {
+      "spawn": "conjuntofiona",
+      "label": "Fiona"
+    },
+    {
+      "spawn": "fitadecorativa",
+      "label": "Fita Decorativa"
+    },
+    {
+      "spawn": "antimagiaflecha",
+      "label": "Flecha Anti Magia"
+    },
+    {
+      "spawn": "ammoarrowsmallgame",
+      "label": "Flecha de Caça"
+    },
+    {
+      "spawn": "ammoarrowfire",
+      "label": "Flecha de fogo"
+    },
+    {
+      "spawn": "ammoarrowpoison",
+      "label": "Flecha de veneno"
+    },
+    {
+      "spawn": "ammoarrowpoisonjapones",
+      "label": "Flecha Envenenada Japonesa"
+    },
+    {
+      "spawn": "ammoarrowdynamite",
+      "label": "Flecha Explosiva"
+    },
+    {
+      "spawn": "ammoarrowfirejapones",
+      "label": "Flecha Incendiária Japonesa"
+    },
+    {
+      "spawn": "ammoarrowfireviking",
+      "label": "Flecha Incendiária Viking"
+    },
+    {
+      "spawn": "ammoarrownormaljapones",
+      "label": "Flecha Japonesa"
+    },
+    {
+      "spawn": "ammoarrownormal",
+      "label": "Flecha normal"
+    },
+    {
+      "spawn": "ammoarrowimproved",
+      "label": "Flecha Reforçada"
+    },
+    {
+      "spawn": "ammoarrownormalviking",
+      "label": "Flecha Viking"
+    },
+    {
+      "spawn": "Blood_Flower",
+      "label": "Flor de Sangue"
+    },
+    {
+      "spawn": "magia_29",
+      "label": "Fogo Consumidor"
+    },
+    {
+      "spawn": "magia_187",
+      "label": "Fogo Infernal"
+    },
+    {
+      "spawn": "fogueiranativaazul",
+      "label": "Fogueira Sagrada Azul"
+    },
+    {
+      "spawn": "fogueiranativaverde",
+      "label": "Fogueira Sagrada Verde"
+    },
+    {
+      "spawn": "fogueiranativavermelha",
+      "label": "Fogueira Sagrada Vermelha"
+    },
+    {
+      "spawn": "folhademaconha",
+      "label": "Folha de Maconha"
+    },
+    {
+      "spawn": "magia_40",
+      "label": "Forças das Trevas"
+    },
+    {
+      "spawn": "conjuntoformal",
+      "label": "Formal"
+    },
+    {
+      "spawn": "printphoto",
+      "label": "Fotografia Revelada"
+    },
+    {
+      "spawn": "Red_Raspberry",
+      "label": "Framboesa Vermelha"
+    },
+    {
+      "spawn": "frangocaipira",
+      "label": "Frango Caipira"
+    },
+    {
+      "spawn": "frangofrito",
+      "label": "Frango Frito"
+    },
+    {
+      "spawn": "frascodevidro",
+      "label": "Frasco de Vidro"
+    },
+    {
+      "spawn": "frutinha",
+      "label": "frutinha"
+    },
+    {
+      "spawn": "yggdrasil",
+      "label": "Fruto YggDrasil"
+    },
+    {
+      "spawn": "magia_63",
+      "label": "Fumaça Espectral"
+    },
+    {
+      "spawn": "fumo",
+      "label": "Fumo"
+    },
+    {
+      "spawn": "magia_1",
+      "label": "Furia dos Céus "
+    },
+    {
+      "spawn": "furiadaagua",
+      "label": "furiadaagua"
+    },
+    {
+      "spawn": "bluejay_c",
+      "label": "Gaio-azul"
+    },
+    {
+      "spawn": "chicken_female",
+      "label": "Galinha"
+    },
+    {
+      "spawn": "chicken_male",
+      "label": "Galo"
+    },
+    {
+      "spawn": "magia_150",
+      "label": "Gamba Espectral"
+    },
+    {
+      "spawn": "hawkt",
+      "label": "Garra de Gavião"
+    },
+    {
+      "spawn": "armadilloc",
+      "label": "Garra de Tatu"
+    },
+    {
+      "spawn": "bearc",
+      "label": "Garra de Urso"
+    },
+    {
+      "spawn": "garrafadeagua",
+      "label": "Garrafa de Água (Craft)"
+    },
+    {
+      "spawn": "garrafadeaguasuja",
+      "label": "Garrafa de Água Suja"
+    },
+    {
+      "spawn": "garrafadeaguavazia",
+      "label": "Garrafa de Água Vazia"
+    },
+    {
+      "spawn": "WEAPON_THROWN_POISONBOTTLE",
+      "label": "Garrafa de Veneno"
+    },
+    {
+      "spawn": "garrafadevidro",
+      "label": "Garrafa de Vidro"
+    },
+    {
+      "spawn": "eaglet",
+      "label": "Garras de Águia"
+    },
+    {
+      "spawn": "owlt",
+      "label": "Garras de Coruja"
+    },
+    {
+      "spawn": "cockc",
+      "label": "Garras de Galo"
+    },
+    {
+      "spawn": "opossumc",
+      "label": "Garras de Saruê"
+    },
+    {
+      "spawn": "gatilhodepistola",
+      "label": "Gatilho de Pistola"
+    },
+    {
+      "spawn": "gatilhodeshotgun",
+      "label": "Gatilho de Shotgun"
+    },
+    {
+      "spawn": "magia_201",
+      "label": "Gato Branco"
+    },
+    {
+      "spawn": "geleiadoce",
+      "label": "Geleia Doce"
+    },
+    {
+      "spawn": "geleinhakidelicia",
+      "label": "Geleinha Ki-Delicia"
+    },
+    {
+      "spawn": "ggadsggasd1",
+      "label": "ggadsggasd1"
+    },
+    {
+      "spawn": "American_Ginseng",
+      "label": "Ginseng Americano"
+    },
+    {
+      "spawn": "Alaskan_Ginseng",
+      "label": "Ginseng do Alasca"
+    },
+    {
+      "spawn": "giz",
+      "label": "Giz"
+    },
+    {
+      "spawn": "scentg",
+      "label": "Glândula de Cheiro"
+    },
+    {
+      "spawn": "gomadetabaco",
+      "label": "Goma de Tabaco"
+    },
+    {
+      "spawn": "gorduraanimal",
+      "label": "Gordura Animal"
+    },
+    {
+      "spawn": "gorduraanimalcurada",
+      "label": "Gordura Animal Curada"
+    },
+    {
+      "spawn": "Xmas3",
+      "label": "Gorro Estrelas"
+    },
+    {
+      "spawn": "Xmas2",
+      "label": "Gorro Verde"
+    },
+    {
+      "spawn": "Xmas4",
+      "label": "Gorro Verde Pontudo"
+    },
+    {
+      "spawn": "Xmas1",
+      "label": "Gorro Vermelho"
+    },
+    {
+      "spawn": "conjuntogovernanta",
+      "label": "Governante"
+    },
+    {
+      "spawn": "grapinados",
+      "label": "Grapinados"
+    },
+    {
+      "spawn": "conjuntogravidez",
+      "label": "Gravidez"
+    },
+    {
+      "spawn": "bestiarioacademia",
+      "label": "Grimôrio da Academia Sobrenatural"
+    },
+    {
+      "spawn": "bestiario7",
+      "label": "Grimório das Bruxas das Trevas"
+    },
+    {
+      "spawn": "bestiario5",
+      "label": "Grimório das Bruxas de Fogo"
+    },
+    {
+      "spawn": "bestiario3",
+      "label": "Grimório das Bruxas do Caos"
+    },
+    {
+      "spawn": "bestiario6",
+      "label": "Grimório das Bruxas do Equilíbrio"
+    },
+    {
+      "spawn": "bestiario4",
+      "label": "Grimório das Bruxas Necromantes"
+    },
+    {
+      "spawn": "bestiario1",
+      "label": "Grimório do Ancião"
+    },
+    {
+      "spawn": "bestiario13",
+      "label": "Grimório do Lobo do Deserto"
+    },
+    {
+      "spawn": "bestiario14",
+      "label": "Grimório dos Anjos"
+    },
+    {
+      "spawn": "bestiario0",
+      "label": "Grimório dos Demônios"
+    },
+    {
+      "spawn": "bestiario8",
+      "label": "Grimório dos Druidas"
+    },
+    {
+      "spawn": "bestiario10",
+      "label": "Grimório dos Lobos Brancos"
+    },
+    {
+      "spawn": "bestiario11",
+      "label": "Grimório dos Lobos Cinzas"
+    },
+    {
+      "spawn": "bestiario9",
+      "label": "Grimório dos Lobos Negros"
+    },
+    {
+      "spawn": "bestiario12",
+      "label": "Grimório dos Lobos Vermelhos"
+    },
+    {
+      "spawn": "bestiario2",
+      "label": "Grimório dos Vampiros"
+    },
+    {
+      "spawn": "gringohat1",
+      "label": "gringohat1"
+    },
+    {
+      "spawn": "gringohat2",
+      "label": "gringohat2"
+    },
+    {
+      "spawn": "gringohat3",
+      "label": "gringohat3"
+    },
+    {
+      "spawn": "Black_Currant",
+      "label": "Groselha Negra"
+    },
+    {
+      "spawn": "guardadepistola",
+      "label": "Guarda de Pistola"
+    },
+    {
+      "spawn": "guardiaoagua",
+      "label": "guardiaoagua"
+    },
+    {
+      "spawn": "guardiaoar",
+      "label": "guardiaoar"
+    },
+    {
+      "spawn": "guardiaofogo",
+      "label": "guardiaofogo"
+    },
+    {
+      "spawn": "guisadodelegumes",
+      "label": "Guisado de Legumes"
+    },
+    {
+      "spawn": "halvaromani",
+      "label": "Halva Romani"
+    },
+    {
+      "spawn": "haxixe2",
+      "label": "Haxixe 2"
+    },
+    {
+      "spawn": "magia_30",
+      "label": "Hemopraga"
+    },
+    {
+      "spawn": "heroina223",
+      "label": "Heroína 223"
+    },
+    {
+      "spawn": "Hflower1",
+      "label": "HFlower1"
+    },
+    {
+      "spawn": "HFlower2",
+      "label": "HFlower2"
+    },
+    {
+      "spawn": "HFlower3",
+      "label": "HFlower3"
+    },
+    {
+      "spawn": "HFlower4",
+      "label": "HFlower4"
+    },
+    {
+      "spawn": "HFlower5",
+      "label": "HFlower5"
+    },
+    {
+      "spawn": "hidromel",
+      "label": "Hidromel"
+    },
+    {
+      "spawn": "Wild_Mint",
+      "label": "Hortelã"
+    },
+    {
+      "spawn": "woman_idcard",
+      "label": "Identidade Feminina"
+    },
+    {
+      "spawn": "man_idcard",
+      "label": "Identidade Masculina"
+    },
+    {
+      "spawn": "magia_64",
+      "label": "Illusio Vitae"
+    },
+    {
+      "spawn": "magia_94",
+      "label": "Illusion Clone"
+    },
+    {
+      "spawn": "magia_115",
+      "label": "Ilusão da Natureza"
+    },
+    {
+      "spawn": "imaculada",
+      "label": "imaculada"
+    },
+    {
+      "spawn": "magia_13",
+      "label": "Impacto celeste"
+    },
+    {
+      "spawn": "magia_156",
+      "label": "Impacto Étereo"
+    },
+    {
+      "spawn": "magia_190",
+      "label": "Impulso de Zéfiro"
+    },
+    {
+      "spawn": "magia_155",
+      "label": "Impulso Umbroso"
+    },
+    {
+      "spawn": "magia_23",
+      "label": "Incendia"
+    },
+    {
+      "spawn": "indiopensador",
+      "label": "indiopensador"
+    },
+    {
+      "spawn": "magia_8",
+      "label": "Infecção"
+    },
+    {
+      "spawn": "magia_66",
+      "label": "Instinto do Caçador"
+    },
+    {
+      "spawn": "conjuntoinverno",
+      "label": "Inverno"
+    },
+    {
+      "spawn": "conjuntoinvernoxadrez",
+      "label": "Inverno Xadrez"
+    },
+    {
+      "spawn": "invisibilidadevamp",
+      "label": "Invisibilidade Vampirica"
+    },
+    {
+      "spawn": "magia_62",
+      "label": "Invocação da Onça Negra"
+    },
+    {
+      "spawn": "magia_61",
+      "label": "Invocação da Pantera"
+    },
+    {
+      "spawn": "magia_89",
+      "label": "Invocação da Praga Viva"
+    },
+    {
+      "spawn": "magia_60",
+      "label": "Invocação do Leão"
+    },
+    {
+      "spawn": "magia_55",
+      "label": "Invocação do Urso"
+    },
+    {
+      "spawn": "invocacaodocoyote",
+      "label": "invocacaodocoyote"
+    },
+    {
+      "spawn": "invocacaoursomorto",
+      "label": "invocacaoursomorto"
+    },
+    {
+      "spawn": "magia_7",
+      "label": "Ira Celestial"
+    },
+    {
+      "spawn": "iscadepeixe",
+      "label": "Isca de Peixe"
+    },
+    {
+      "spawn": "magia_33",
+      "label": "Jardim das Borboletas"
+    },
+    {
+      "spawn": "magia_49",
+      "label": "Jardim das Rosas Negras"
+    },
+    {
+      "spawn": "WEAPON_MOONSHINE_JUG",
+      "label": "Jarro de Licor"
+    },
+    {
+      "spawn": "magia_113",
+      "label": "Javali Ancestral"
+    },
+    {
+      "spawn": "magia_144",
+      "label": "Javali Espectral"
+    },
+    {
+      "spawn": "judgewig",
+      "label": "judgewig"
+    },
+    {
+      "spawn": "katana01",
+      "label": "Katana Blue"
+    },
+    {
+      "spawn": "katana07",
+      "label": "Katana Custom"
+    },
+    {
+      "spawn": "katana02",
+      "label": "Katana Green"
+    },
+    {
+      "spawn": "katana06",
+      "label": "Katana Grey"
+    },
+    {
+      "spawn": "katana05",
+      "label": "Katana Purple"
+    },
+    {
+      "spawn": "katana03",
+      "label": "Katana Red"
+    },
+    {
+      "spawn": "katana04",
+      "label": "Katana Yellow"
+    },
+    {
+      "spawn": "kauffmann",
+      "label": "Kauffmann Sussurro do Inferno"
+    },
+    {
+      "spawn": "ketchup",
+      "label": "Ketchup"
+    },
+    {
+      "spawn": "kitagulhas",
+      "label": "Kit Agulhas"
+    },
+    {
+      "spawn": "horsetrain",
+      "label": "Kit de Treino"
+    },
+    {
+      "spawn": "kitlinhas",
+      "label": "Kit Linhas"
+    },
+    {
+      "spawn": "docanimalkit",
+      "label": "Kit Veterinário"
+    },
+    {
+      "spawn": "wool",
+      "label": "Lã"
+    },
+    {
+      "spawn": "ladeovelha",
+      "label": "Lã de Ovelha"
+    },
+    {
+      "spawn": "magia_21",
+      "label": "Labareda Solar"
+    },
+    {
+      "spawn": "WEAPON_LASSO_REINFORCED",
+      "label": "Laço Reforçado"
+    },
+    {
+      "spawn": "lactose",
+      "label": "Lactose"
+    },
+    {
+      "spawn": "crawfish_c",
+      "label": "Lagosta"
+    },
+    {
+      "spawn": "magia_192",
+      "label": "Lamina do Trovão"
+    },
+    {
+      "spawn": "WEAPON_MELEE_LANTERN_ELECTRIC",
+      "label": "Lampião Elétrico"
+    },
+    {
+      "spawn": "WEAPON_MELEE_CLEAVER",
+      "label": "Lança"
+    },
+    {
+      "spawn": "lanca1",
+      "label": "lanca1"
+    },
+    {
+      "spawn": "lanca2",
+      "label": "lanca2"
+    },
+    {
+      "spawn": "WEAPON_MELEE_LANTERN",
+      "label": "Lanterna"
+    },
+    {
+      "spawn": "WEAPON_MELEE_DAVY_LANTERN",
+      "label": "Lanterna Davy"
+    },
+    {
+      "spawn": "horselantern",
+      "label": "Lanterna de Cavalo"
+    },
+    {
+      "spawn": "conjuntolapislazuli",
+      "label": "Lápis Lazúli"
+    },
+    {
+      "spawn": "Orange",
+      "label": "Laranja"
+    },
+    {
+      "spawn": "laudano2",
+      "label": "Laudano"
+    },
+    {
+      "spawn": "laudodoctor",
+      "label": "Laudo de Avaliação Psicológica"
+    },
+    {
+      "spawn": "magia_110",
+      "label": "Leão Ancestral"
+    },
+    {
+      "spawn": "lefse",
+      "label": "Lefse"
+    },
+    {
+      "spawn": "leitedecabra",
+      "label": "Leite de Cabra"
+    },
+    {
+      "spawn": "milk_donkey",
+      "label": "Leite de Mula"
+    },
+    {
+      "spawn": "milk_pig",
+      "label": "Leite de Porca"
+    },
+    {
+      "spawn": "milk",
+      "label": "Leite de Vaca"
+    },
+    {
+      "spawn": "leitefermentado",
+      "label": "Leite Fermentado"
+    },
+    {
+      "spawn": "leitequente",
+      "label": "Leite Quente"
+    },
+    {
+      "spawn": "libidgelbufalino",
+      "label": "Libdigel Bufalino"
+    },
+    {
+      "spawn": "libidgelconcentrado",
+      "label": "Libid Gel Concentrado"
+    },
+    {
+      "spawn": "Libidgelasneiro",
+      "label": "Libidgel Asneiro"
+    },
+    {
+      "spawn": "Libidgelaviario",
+      "label": "Libidgel Aviário"
+    },
+    {
+      "spawn": "LibidgelBovino",
+      "label": "Libidgel Bovino"
+    },
+    {
+      "spawn": "Libidgelcaprino",
+      "label": "Libidgel Caprino"
+    },
+    {
+      "spawn": "libidgelequino",
+      "label": "Libidgel Equino"
+    },
+    {
+      "spawn": "Libidgelovino",
+      "label": "Libidgel Ovino"
+    },
+    {
+      "spawn": "Libidgelsuino",
+      "label": "Libidgel Suíno"
+    },
+    {
+      "spawn": "licencadecaca",
+      "label": "Licença de Caçada Lendária"
+    },
+    {
+      "spawn": "licor",
+      "label": "Licor"
+    },
+    {
+      "spawn": "lilica_aviao",
+      "label": "lilica_aviao"
+    },
+    {
+      "spawn": "Lemon",
+      "label": "Limão"
+    },
+    {
+      "spawn": "limonadacomhortela",
+      "label": "Limonada com Hortelã"
+    },
+    {
+      "spawn": "lingotedeaco",
+      "label": "Lingote de Aço"
+    },
+    {
+      "spawn": "lingotedecobre",
+      "label": "Lingote de Cobre"
+    },
+    {
+      "spawn": "lingotedeferro",
+      "label": "Lingote de Ferro"
+    },
+    {
+      "spawn": "lingotedeouro",
+      "label": "Lingote de Ouro"
+    },
+    {
+      "spawn": "lingotedeplatina",
+      "label": "Lingote de Platina"
+    },
+    {
+      "spawn": "lingotedeprata",
+      "label": "Lingote de Prata"
+    },
+    {
+      "spawn": "linhadealgodao",
+      "label": "Linha de Algodão"
+    },
+    {
+      "spawn": "Flax",
+      "label": "Linho"
+    },
+    {
+      "spawn": "conjuntolinton",
+      "label": "Linton"
+    },
+    {
+      "spawn": "bestiario16",
+      "label": "Livro cultura cigana"
+    },
+    {
+      "spawn": "livrodecaldeirasavancadas",
+      "label": "Livro de Caldeiras Avançadas"
+    },
+    {
+      "spawn": "livrodereceitas",
+      "label": "Livro de Receitas"
+    },
+    {
+      "spawn": "livrodesobrevivencia",
+      "label": "Livro de Sobrevivência"
+    },
+    {
+      "spawn": "livrodetreino",
+      "label": "Livro de Treino"
+    },
+    {
+      "spawn": "bestiario15",
+      "label": "Livro Pirata"
+    },
+    {
+      "spawn": "culturalviking",
+      "label": "Livro Viking"
+    },
+    {
+      "spawn": "magia_24",
+      "label": "lluminus Avançada"
+    },
+    {
+      "spawn": "horseloasout3",
+      "label": "Loadout Cavalo III"
+    },
+    {
+      "spawn": "lobinho",
+      "label": "lobinho"
+    },
+    {
+      "spawn": "magia_171",
+      "label": "Lobinho Branco"
+    },
+    {
+      "spawn": "magia_166",
+      "label": "Lobinho Preto"
+    },
+    {
+      "spawn": "magia_176",
+      "label": "Lobinho Vermelho"
+    },
+    {
+      "spawn": "magia_169",
+      "label": "Lobo Branco"
+    },
+    {
+      "spawn": "magia_179",
+      "label": "Lobo Cinza"
+    },
+    {
+      "spawn": "magia_183",
+      "label": "Lobo Deserto"
+    },
+    {
+      "spawn": "magia_164",
+      "label": "Lobo Negro"
+    },
+    {
+      "spawn": "magia_174",
+      "label": "Lobo Vermelho"
+    },
+    {
+      "spawn": "lobo_kid",
+      "label": "lobo_kid"
+    },
+    {
+      "spawn": "mlockpickresidencial",
+      "label": "Lock Pick Residencial"
+    },
+    {
+      "spawn": "lockpick",
+      "label": "Lockpick"
+    },
+    {
+      "spawn": "lolo",
+      "label": "Loló"
+    },
+    {
+      "spawn": "conjuntolove",
+      "label": "Love"
+    },
+    {
+      "spawn": "chainpickerel2_c",
+      "label": "Lucio Grande"
+    },
+    {
+      "spawn": "chainpickerel_c",
+      "label": "Lucio-de-Cadeira"
+    },
+    {
+      "spawn": "conjuntoluxuoso",
+      "label": "Luxuoso"
+    },
+    {
+      "spawn": "Apple",
+      "label": "Maçã"
+    },
+    {
+      "spawn": "macadoamor",
+      "label": "Maçã do Amor"
+    },
+    {
+      "spawn": "machado",
+      "label": "Machado"
+    },
+    {
+      "spawn": "WEAPON_MELEE_HATCHET_HUNTER",
+      "label": "Machado Caçador"
+    },
+    {
+      "spawn": "WEAPON_MELEE_HATCHET",
+      "label": "Machado de Guerra"
+    },
+    {
+      "spawn": "machadoreforcado",
+      "label": "Machado Reforçado"
+    },
+    {
+      "spawn": "WEAPON_MELEE_MACHETE",
+      "label": "Machete"
+    },
+    {
+      "spawn": "WEAPON_MELEE_MACHETE_COLLECTOR",
+      "label": "Machete do Colecionador"
+    },
+    {
+      "spawn": "maconha",
+      "label": "Maconha"
+    },
+    {
+      "spawn": "madeiradecarvalho",
+      "label": "Madeira de Carvalho"
+    },
+    {
+      "spawn": "madeiradecedro",
+      "label": "Madeira de Cedro"
+    },
+    {
+      "spawn": "madeiradepinheiro",
+      "label": "Madeira de Pinheiro"
+    },
+    {
+      "spawn": "conjuntomademoiselle",
+      "label": "Mademoiselle"
+    },
+    {
+      "spawn": "magia_117",
+      "label": "Magia da Água"
+    },
+    {
+      "spawn": "magia_25",
+      "label": "Magia do Caminho"
+    },
+    {
+      "spawn": "magia15",
+      "label": "magia15"
+    },
+    {
+      "spawn": "magia3",
+      "label": "magia3"
+    },
+    {
+      "spawn": "magia5",
+      "label": "magia5"
+    },
+    {
+      "spawn": "magia6",
+      "label": "magia6"
+    },
+    {
+      "spawn": "magia65",
+      "label": "magia65"
+    },
+    {
+      "spawn": "magiadesangue",
+      "label": "magiadesangue"
+    },
+    {
+      "spawn": "magiastaff10",
+      "label": "magiastaff10"
+    },
+    {
+      "spawn": "magiastaff55",
+      "label": "magiastaff55"
+    },
+    {
+      "spawn": "magiastaff56",
+      "label": "magiastaff56"
+    },
+    {
+      "spawn": "magiastaff57",
+      "label": "magiastaff57"
+    },
+    {
+      "spawn": "magiastaff58",
+      "label": "magiastaff58"
+    },
+    {
+      "spawn": "magiastaff6",
+      "label": "magiastaff6"
+    },
+    {
+      "spawn": "magiastaff7",
+      "label": "magiastaff7"
+    },
+    {
+      "spawn": "magiastaff8",
+      "label": "magiastaff8"
+    },
+    {
+      "spawn": "magia_cura",
+      "label": "magia_cura"
+    },
+    {
+      "spawn": "magistaff35",
+      "label": "magistaff35"
+    },
+    {
+      "spawn": "magia_193",
+      "label": "Maldição da Fome"
+    },
+    {
+      "spawn": "magia_37",
+      "label": "Maldição do Abismo"
+    },
+    {
+      "spawn": "magia_80",
+      "label": "Maldição do Morto-Vivo"
+    },
+    {
+      "spawn": "magia_69",
+      "label": "Maldição do Rato"
+    },
+    {
+      "spawn": "magia_71",
+      "label": "Maldição do Sapo"
+    },
+    {
+      "spawn": "mamadeira",
+      "label": "Mamadeira"
+    },
+    {
+      "spawn": "mamadeiram",
+      "label": "Mamadeira"
+    },
+    {
+      "spawn": "conjuntomamae",
+      "label": "Mamãe"
+    },
+    {
+      "spawn": "horseblanket",
+      "label": "Manta de Cavalo"
+    },
+    {
+      "spawn": "blanketwolf",
+      "label": "Manta de Lobo"
+    },
+    {
+      "spawn": "blanketbear",
+      "label": "Manta de Urso"
+    },
+    {
+      "spawn": "manteiganatural",
+      "label": "Manteiga Natural"
+    },
+    {
+      "spawn": "manualboanoitecinderela",
+      "label": "Manual Boa Noite Cinderela"
+    },
+    {
+      "spawn": "manualcocaina",
+      "label": "Manual Cocaína"
+    },
+    {
+      "spawn": "manualcristal",
+      "label": "Manual Cristal"
+    },
+    {
+      "spawn": "manualdecruza",
+      "label": "Manual de Cruza"
+    },
+    {
+      "spawn": "manualdemunicao",
+      "label": "Manual de Munição"
+    },
+    {
+      "spawn": "manualdepistola",
+      "label": "Manual de Pistola"
+    },
+    {
+      "spawn": "manualderepetidora",
+      "label": "Manual de Repetidora"
+    },
+    {
+      "spawn": "manualderevolver",
+      "label": "Manual de Revólver"
+    },
+    {
+      "spawn": "manualderifle",
+      "label": "Manual de Rifle"
+    },
+    {
+      "spawn": "manualdeshotgun",
+      "label": "Manual de Shotgun"
+    },
+    {
+      "spawn": "manualpinoquio",
+      "label": "Manual do Pinoquio"
+    },
+    {
+      "spawn": "manualhaxixe",
+      "label": "Manual Haxixe"
+    },
+    {
+      "spawn": "manualheroina",
+      "label": "Manual Heroína"
+    },
+    {
+      "spawn": "manuallaudano",
+      "label": "Manual Láudano"
+    },
+    {
+      "spawn": "manuallolo",
+      "label": "Manual Loló"
+    },
+    {
+      "spawn": "manualmaconha",
+      "label": "Manual Maconha"
+    },
+    {
+      "spawn": "manualmetanfetamina",
+      "label": "Manual Metanfetamina"
+    },
+    {
+      "spawn": "manualmetanol",
+      "label": "Manual Metanol"
+    },
+    {
+      "spawn": "manualminoxidil",
+      "label": "Manual Minoxidil"
+    },
+    {
+      "spawn": "manualmonshine",
+      "label": "Manual Moonshine"
+    },
+    {
+      "spawn": "manualmorfina",
+      "label": "Manual Morfina"
+    },
+    {
+      "spawn": "manualopio",
+      "label": "Manual Ópio"
+    },
+    {
+      "spawn": "manualrapper",
+      "label": "Manual Rapé"
+    },
+    {
+      "spawn": "manualrumpirata",
+      "label": "Manual Rum Pirata"
+    },
+    {
+      "spawn": "manualtadalafila",
+      "label": "Manual Tadalafila"
+    },
+    {
+      "spawn": "manualtrembolona",
+      "label": "Manual Trembolona"
+    },
+    {
+      "spawn": "manualfogo",
+      "label": "manualfogo"
+    },
+    {
+      "spawn": "mao1",
+      "label": "mao1"
+    },
+    {
+      "spawn": "magia_161",
+      "label": "Mãos de Fogo"
+    },
+    {
+      "spawn": "maos3",
+      "label": "maos3"
+    },
+    {
+      "spawn": "maos4",
+      "label": "maos4"
+    },
+    {
+      "spawn": "maos5",
+      "label": "maos5"
+    },
+    {
+      "spawn": "maos7",
+      "label": "maos7"
+    },
+    {
+      "spawn": "Choc_Daisy",
+      "label": "Margarida de Chocolate"
+    },
+    {
+      "spawn": "conjuntomariabonita",
+      "label": "Maria Bonita"
+    },
+    {
+      "spawn": "conjuntomarinheiro",
+      "label": "Marinheiro"
+    },
+    {
+      "spawn": "WEAPON_MELEE_HAMMER",
+      "label": "Martelo"
+    },
+    {
+      "spawn": "marteloderevolver",
+      "label": "Martelo de Revólver"
+    },
+    {
+      "spawn": "hammer01",
+      "label": "Martelo do Anão"
+    },
+    {
+      "spawn": "marreta_by_lilica",
+      "label": "Martelo Mjolnir"
+    },
+    {
+      "spawn": "kitsunemask_by_lilica",
+      "label": "Mascara da Raposa"
+    },
+    {
+      "spawn": "masklilica_by_lilica",
+      "label": "Mascara de Baile"
+    },
+    {
+      "spawn": "horsemask1",
+      "label": "Máscara de Cavalo I"
+    },
+    {
+      "spawn": "mascaradiabo_by_lilica",
+      "label": "Máscara do Diabo"
+    },
+    {
+      "spawn": "mascaraecododesfiladeiro",
+      "label": "Mascara eco do desfiladeiro"
+    },
+    {
+      "spawn": "mascaragritodatempestade",
+      "label": "Mascara Grito da tempestade"
+    },
+    {
+      "spawn": "native_mask01_blue",
+      "label": "Máscara Nativa Azul"
+    },
+    {
+      "spawn": "native_mask01_green",
+      "label": "Máscara Nativa Verde"
+    },
+    {
+      "spawn": "native_mask01_red",
+      "label": "Máscara Nativa Vermelha"
+    },
+    {
+      "spawn": "diamante_garimpo",
+      "label": "Máscara Nativa Vermelha"
+    },
+    {
+      "spawn": "mascaraolhardanoite",
+      "label": "Mascara Olhar da Noite"
+    },
+    {
+      "spawn": "mascarapassodotrovao",
+      "label": "Máscara passo do trovão"
+    },
+    {
+      "spawn": "magia_14",
+      "label": "Maternidade Avançada"
+    },
+    {
+      "spawn": "meladodecana",
+      "label": "Melado de Cana"
+    },
+    {
+      "spawn": "timber_table",
+      "label": "Mesa de Drogas"
+    },
+    {
+      "spawn": "goldtable",
+      "label": "Mesa de Garimpo"
+    },
+    {
+      "spawn": "p_goldcradlestand01x",
+      "label": "Mesa de Garimpo"
+    },
+    {
+      "spawn": "stake02",
+      "label": "Metal Stake"
+    },
+    {
+      "spawn": "metanfetamina",
+      "label": "Metanfetamina"
+    },
+    {
+      "spawn": "metanol",
+      "label": "Metanol"
+    },
+    {
+      "spawn": "magia_26",
+      "label": "Meteoro de Fogo"
+    },
+    {
+      "spawn": "mezcal",
+      "label": "Mezcal"
+    },
+    {
+      "spawn": "conjuntomia",
+      "label": "Mia"
+    },
+    {
+      "spawn": "Yarrow",
+      "label": "Mil-Folhas"
+    },
+    {
+      "spawn": "Corn",
+      "label": "Milho"
+    },
+    {
+      "spawn": "milkshakeirmaos",
+      "label": "Milkshake 2 Irmãos"
+    },
+    {
+      "spawn": "milkshakedeameixa",
+      "label": "Milkshake de Ameixa"
+    },
+    {
+      "spawn": "milkshakedechocolate",
+      "label": "Milkshake de Chocolate"
+    },
+    {
+      "spawn": "milkshakedemirtilo",
+      "label": "Milkshake de Mirtilo"
+    },
+    {
+      "spawn": "mineriodecobre",
+      "label": "Minério de Cobre"
+    },
+    {
+      "spawn": "mineriodeenxofre",
+      "label": "Minério de Enxofre"
+    },
+    {
+      "spawn": "mineriodeferro",
+      "label": "Minério de Ferro"
+    },
+    {
+      "spawn": "mineriodemanganes",
+      "label": "Minério de Manganês"
+    },
+    {
+      "spawn": "mineriodeouro",
+      "label": "Minério de Ouro"
+    },
+    {
+      "spawn": "mineriodeplatina",
+      "label": "Minério de Platina"
+    },
+    {
+      "spawn": "mineriodeprata",
+      "label": "Minério de Prata"
+    },
+    {
+      "spawn": "mineriodesalitre",
+      "label": "Minério de Salitre"
+    },
+    {
+      "spawn": "mingaudemilho",
+      "label": "Mingau de Milho"
+    },
+    {
+      "spawn": "minoxidil",
+      "label": "Minoxidil"
+    },
+    {
+      "spawn": "miraderepetidora",
+      "label": "Mira de Repetidora"
+    },
+    {
+      "spawn": "miraderifle",
+      "label": "Mira de Rifle"
+    },
+    {
+      "spawn": "Evergreen_Huckleberry",
+      "label": "Mirtilo Sempre-Verde"
+    },
+    {
+      "spawn": "MissouriFoxTrotterAmberChampagne",
+      "label": "MissouriFoxTrotterAmberChampagne"
+    },
+    {
+      "spawn": "misturadecarnes",
+      "label": "Mistura de Carnes"
+    },
+    {
+      "spawn": "mochi",
+      "label": "Mochi"
+    },
+    {
+      "spawn": "satchel",
+      "label": "Mochila de 20 Kg"
+    },
+    {
+      "spawn": "moedaceutrevas",
+      "label": "Moeda Céu Trevas"
+    },
+    {
+      "spawn": "diplomaacademia",
+      "label": "Moeda da Academia Sobrenatural"
+    },
+    {
+      "spawn": "moedadeguarma",
+      "label": "Moeda de Guarma"
+    },
+    {
+      "spawn": "moedademarabo",
+      "label": "Moeda de Marabô"
+    },
+    {
+      "spawn": "diplomadehonraacademia",
+      "label": "Moeda destaque da Academia Sobrenatural"
+    },
+    {
+      "spawn": "moedaturcolouco",
+      "label": "Moeda Turco louco"
+    },
+    {
+      "spawn": "moedor",
+      "label": "Moedor"
+    },
+    {
+      "spawn": "molhodetomate",
+      "label": "Molho de Tomate"
+    },
+    {
+      "spawn": "montantededinamite",
+      "label": "Montante de Dinamite"
+    },
+    {
+      "spawn": "monshine2",
+      "label": "Moonshine"
+    },
+    {
+      "spawn": "bat_c",
+      "label": "Morcego"
+    },
+    {
+      "spawn": "magia_77",
+      "label": "Morcego Ancestral"
+    },
+    {
+      "spawn": "morfina",
+      "label": "Morfina"
+    },
+    {
+      "spawn": "conjuntomorgan",
+      "label": "Morgan"
+    },
+    {
+      "spawn": "magia_79",
+      "label": "Mortalis"
+    },
+    {
+      "spawn": "magia_75",
+      "label": "Morto Vivo Ancestral"
+    },
+    {
+      "spawn": "donkey_female",
+      "label": "Mula Fêmea"
+    },
+    {
+      "spawn": "donkey_male",
+      "label": "Mula Macho"
+    },
+    {
+      "spawn": "ammopistolnormal",
+      "label": "Munição de Pistola"
+    },
+    {
+      "spawn": "ammopistolexplosive",
+      "label": "Munição de Pistola Explosiva"
+    },
+    {
+      "spawn": "ammopistolexpress",
+      "label": "Munição de Pistola Expressa"
+    },
+    {
+      "spawn": "ammopistolsplitpoint",
+      "label": "Munição de Pistola Ponto Dividido"
+    },
+    {
+      "spawn": "ammopistolvelocity",
+      "label": "Munição de Pistola Velocidade"
+    },
+    {
+      "spawn": "ammorepeaternormal",
+      "label": "Munição de Repetidora"
+    },
+    {
+      "spawn": "ammorepeaterexplosive",
+      "label": "Munição de Repetidora Explosiva"
+    },
+    {
+      "spawn": "ammorepeaterexpress",
+      "label": "Munição de Repetidora Expressa"
+    },
+    {
+      "spawn": "ammorepeatersplitpoint",
+      "label": "Munição de Repetidora Ponto Dividido"
+    },
+    {
+      "spawn": "ammorepeatervelocity",
+      "label": "Munição de Repetidora Velocidade"
+    },
+    {
+      "spawn": "ammorevolvernormal",
+      "label": "Munição de Revólver"
+    },
+    {
+      "spawn": "ammorevolverexplosive",
+      "label": "Munição de Revólver Explosiva"
+    },
+    {
+      "spawn": "ammorevolverexpress",
+      "label": "Munição de Revólver Expressa"
+    },
+    {
+      "spawn": "ammorevolversplitpoint",
+      "label": "Munição de Revólver Ponto Dividido"
+    },
+    {
+      "spawn": "ammorevolvervelocity",
+      "label": "Munição de Revólver Velocidade"
+    },
+    {
+      "spawn": "ammoriflenormal",
+      "label": "Munição de Rifle"
+    },
+    {
+      "spawn": "ammoelephant",
+      "label": "Munição de Rifle Elefante"
+    },
+    {
+      "spawn": "ammorifleexplosive",
+      "label": "Munição de Rifle Explosiva"
+    },
+    {
+      "spawn": "ammorifleexpress",
+      "label": "Munição de Rifle Expressa"
+    },
+    {
+      "spawn": "ammorifesplitpoint",
+      "label": "Munição de Rifle Ponto Dividido"
+    },
+    {
+      "spawn": "ammoriflesplitpoint",
+      "label": "Munição de Rifle Ponto Dividido"
+    },
+    {
+      "spawn": "ammoriflevelocity",
+      "label": "Munição de Rifle Velocidade"
+    },
+    {
+      "spawn": "ammoshotgunnormal",
+      "label": "Munição de Shotgun"
+    },
+    {
+      "spawn": "ammoshotgunexplosive",
+      "label": "Munição de Shotgun Explosiva"
+    },
+    {
+      "spawn": "ammoshotgunincendiary",
+      "label": "Munição de Shotgun Incendiária"
+    },
+    {
+      "spawn": "ammoshotgunslug",
+      "label": "Munição de Shotgun Slug"
+    },
+    {
+      "spawn": "ammovarmint",
+      "label": "Munição de Varmint"
+    },
+    {
+      "spawn": "ammovarminttranq",
+      "label": "Munição de Varmint Tranquilizante"
+    },
+    {
+      "spawn": "murakumogiri_by_lilica",
+      "label": "Murakumogiri"
+    },
+    {
+      "spawn": "nachos",
+      "label": "Nachos"
+    },
+    {
+      "spawn": "conjuntonancy",
+      "label": "Nancy"
+    },
+    {
+      "spawn": "nata",
+      "label": "Nata"
+    },
+    {
+      "spawn": "spear01",
+      "label": "Natif spear"
+    },
+    {
+      "spawn": "club05",
+      "label": "Native Club"
+    },
+    {
+      "spawn": "nativo01",
+      "label": "nativo01"
+    },
+    {
+      "spawn": "nativomask",
+      "label": "nativomask"
+    },
+    {
+      "spawn": "magia_39",
+      "label": "Névoa"
+    },
+    {
+      "spawn": "magia_17",
+      "label": "Névoa da Escuridão"
+    },
+    {
+      "spawn": "magia_22",
+      "label": "Névoa do Abismo"
+    },
+    {
+      "spawn": "magia_18",
+      "label": "Névoa do Sussurro"
+    },
+    {
+      "spawn": "magia_51",
+      "label": "Névoa Venenosa"
+    },
+    {
+      "spawn": "ns1",
+      "label": "ns1"
+    },
+    {
+      "spawn": "ns10",
+      "label": "ns10"
+    },
+    {
+      "spawn": "ns11",
+      "label": "ns11"
+    },
+    {
+      "spawn": "ns2",
+      "label": "ns2"
+    },
+    {
+      "spawn": "ns3",
+      "label": "ns3"
+    },
+    {
+      "spawn": "ns4",
+      "label": "ns4"
+    },
+    {
+      "spawn": "ns5",
+      "label": "ns5"
+    },
+    {
+      "spawn": "ns6",
+      "label": "ns6"
+    },
+    {
+      "spawn": "ns7",
+      "label": "ns7"
+    },
+    {
+      "spawn": "ns8",
+      "label": "ns8"
+    },
+    {
+      "spawn": "ns9",
+      "label": "ns9"
+    },
+    {
+      "spawn": "magia_27",
+      "label": "Nuvém acida"
+    },
+    {
+      "spawn": "magia_47",
+      "label": "O Pacto"
+    },
+    {
+      "spawn": "magia_44",
+      "label": "O Pacto Avançado"
+    },
+    {
+      "spawn": "copaiba",
+      "label": "Óleo de Copaíba"
+    },
+    {
+      "spawn": "oleodemaconha",
+      "label": "Óleo de Maconha"
+    },
+    {
+      "spawn": "oleovegetal",
+      "label": "Óleo Vegetal"
+    },
+    {
+      "spawn": "panthere",
+      "label": "Olho de Pantera"
+    },
+    {
+      "spawn": "olhodeskadi",
+      "label": "olhodeskadi"
+    },
+    {
+      "spawn": "olhodocacador",
+      "label": "olhodocacador"
+    },
+    {
+      "spawn": "juntooliva",
+      "label": "Oliva"
+    },
+    {
+      "spawn": "omegabege",
+      "label": "omegabege"
+    },
+    {
+      "spawn": "omegacinza",
+      "label": "omegacinza"
+    },
+    {
+      "spawn": "magia_9",
+      "label": "Onda Carmesin"
+    },
+    {
+      "spawn": "magia_158",
+      "label": "Onda do Delírio"
+    },
+    {
+      "spawn": "hannyamask_by_lilica",
+      "label": "Oni Mascara"
+    },
+    {
+      "spawn": "conjuntoopera",
+      "label": "Ópera"
+    },
+    {
+      "spawn": "opio",
+      "label": "Ópio"
+    },
+    {
+      "spawn": "magia_197",
+      "label": "Orbe da Consciência"
+    },
+    {
+      "spawn": "Oregano",
+      "label": "Orégano"
+    },
+    {
+      "spawn": "magia_34",
+      "label": "Os Elementos"
+    },
+    {
+      "spawn": "ouro_garimpo",
+      "label": "Ouro de Garimpo"
+    },
+    {
+      "spawn": "ouro_dos_tolos",
+      "label": "Ouro dos Tolos"
+    },
+    {
+      "spawn": "sheep_female",
+      "label": "Ovelha"
+    },
+    {
+      "spawn": "eggs",
+      "label": "Ovos"
+    },
+    {
+      "spawn": "ovosmexidoscombacon",
+      "label": "Ovos Mexidos com Bacon"
+    },
+    {
+      "spawn": "padeescavacao",
+      "label": "Pá de Escavação"
+    },
+    {
+      "spawn": "padeescavacaoprofissional",
+      "label": "Pá Profissional"
+    },
+    {
+      "spawn": "ammomolotov",
+      "label": "Pacote Coquetel de Molotov"
+    },
+    {
+      "spawn": "ammovolmolotov",
+      "label": "Pacote Coquetel de Molotov Volátil"
+    },
+    {
+      "spawn": "ammobola",
+      "label": "Pacote de boleadeira"
+    },
+    {
+      "spawn": "ammobolla",
+      "label": "Pacote de Boleadeira de Pedra (3x)"
+    },
+    {
+      "spawn": "randomcard",
+      "label": "Pacote de Coleção"
+    },
+    {
+      "spawn": "ammodynamite",
+      "label": "Pacote de Dinamite"
+    },
+    {
+      "spawn": "ammovoldynamite",
+      "label": "Pacote de dinamite volátil"
+    },
+    {
+      "spawn": "ammoknives",
+      "label": "Pacote de faca de Arremesso"
+    },
+    {
+      "spawn": "ammopoisonbottle",
+      "label": "Pacote de Frasco de Veneno"
+    },
+    {
+      "spawn": "ammotomahawk",
+      "label": "Pacote de Tomahawk"
+    },
+    {
+      "spawn": "pan01",
+      "label": "Pan"
+    },
+    {
+      "spawn": "flyermural2",
+      "label": "Panfleto do Mural"
+    },
+    {
+      "spawn": "flyermural",
+      "label": "Panfleto para Mural"
+    },
+    {
+      "spawn": "paninhodearma",
+      "label": "Paninho de Arma"
+    },
+    {
+      "spawn": "panogrosso",
+      "label": "Pano Grosso"
+    },
+    {
+      "spawn": "paocommanteiga",
+      "label": "Pão com Manteiga"
+    },
+    {
+      "spawn": "paocommortadela",
+      "label": "Pão com Mortadela"
+    },
+    {
+      "spawn": "paodemelado",
+      "label": "Pão de Melado"
+    },
+    {
+      "spawn": "paodequeijorustico",
+      "label": "Pão de Queijo Rústico"
+    },
+    {
+      "spawn": "oriole_c",
+      "label": "Papa-figo-com-Capuz"
+    },
+    {
+      "spawn": "papagaiazinha_by_lilica",
+      "label": "Papagaiazinha"
+    },
+    {
+      "spawn": "papaelmanchado",
+      "label": "Papel Washi"
+    },
+    {
+      "spawn": "papelaorustico",
+      "label": "Papelão Rústico"
+    },
+    {
+      "spawn": "sparrow1_c",
+      "label": "Pardal"
+    },
+    {
+      "spawn": "sparrow0_c",
+      "label": "Pardal Comum"
+    },
+    {
+      "spawn": "sparrow2_c",
+      "label": "Pardal Dourado"
+    },
+    {
+      "spawn": "songbird2_c",
+      "label": "Pássaro Escarlate"
+    },
+    {
+      "spawn": "songbird_c",
+      "label": "Passeri"
+    },
+    {
+      "spawn": "pasteldefrango",
+      "label": "Pastel de Frango"
+    },
+    {
+      "spawn": "lizardl",
+      "label": "Pata de Lagarto"
+    },
+    {
+      "spawn": "patinho_by_lilica",
+      "label": "patinho_by_lilica"
+    },
+    {
+      "spawn": "pavil",
+      "label": "Pavio"
+    },
+    {
+      "spawn": "rabbitpaw",
+      "label": "Pé de Coelho"
+    },
+    {
+      "spawn": "Na6",
+      "label": "Pedaço de cabelo de ouro de penas"
+    },
+    {
+      "spawn": "pedaco_de_lixo",
+      "label": "Pedaço de Lixo"
+    },
+    {
+      "spawn": "pedradaconexao",
+      "label": "pedradaconexao"
+    },
+    {
+      "spawn": "pedras_bonitas",
+      "label": "Pedras Preciosas"
+    },
+    {
+      "spawn": "peixeassado",
+      "label": "Peixe Assado"
+    },
+    {
+      "spawn": "bullheadcat2_c",
+      "label": "Peixe-Gato Grande"
+    },
+    {
+      "spawn": "bullheadcat_c",
+      "label": "Peixe-Gato-Touro"
+    },
+    {
+      "spawn": "mooses",
+      "label": "Pele de Alce"
+    },
+    {
+      "spawn": "legmooses2",
+      "label": "Pele de Alce Cavaleiro"
+    },
+    {
+      "spawn": "legmooses1",
+      "label": "Pele de Alce Floco-de-Neve"
+    },
+    {
+      "spawn": "legelks",
+      "label": "Pele de Alce Lendário"
+    },
+    {
+      "spawn": "legmooses",
+      "label": "Pele de Alce Lendário"
+    },
+    {
+      "spawn": "legmooses3",
+      "label": "Pele de Alce Ruddy"
+    },
+    {
+      "spawn": "prongs",
+      "label": "Pele de Antilocapra"
+    },
+    {
+      "spawn": "legprongs",
+      "label": "Pele de Antilocapra Lendária"
+    },
+    {
+      "spawn": "bisons",
+      "label": "Pele de Bisão"
+    },
+    {
+      "spawn": "legbisons",
+      "label": "Pele de Bisão Lendário"
+    },
+    {
+      "spawn": "legbisons3",
+      "label": "Pele de Bisão Payata Lendário"
+    },
+    {
+      "spawn": "legbisons1",
+      "label": "Pele de Bisão Tatanka Lendário"
+    },
+    {
+      "spawn": "legbisons2",
+      "label": "Pele de Bisão Wynian Lendário"
+    },
+    {
+      "spawn": "rams",
+      "label": "Pele de Bode"
+    },
+    {
+      "spawn": "legrams2",
+      "label": "Pele de Bode Carvão"
+    },
+    {
+      "spawn": "legrams4",
+      "label": "Pele de Bode de Grande Chifre"
+    },
+    {
+      "spawn": "legrams1",
+      "label": "Pele de Bode Gabbro"
+    },
+    {
+      "spawn": "legramhorn",
+      "label": "Pele de Bode Lendário"
+    },
+    {
+      "spawn": "legrams3",
+      "label": "Pele de Bode Rutilo"
+    },
+    {
+      "spawn": "goats",
+      "label": "Pele de Cabra"
+    },
+    {
+      "spawn": "fsnakes",
+      "label": "Pele de Cascavel"
+    },
+    {
+      "spawn": "beawers",
+      "label": "Pele de Castor"
+    },
+    {
+      "spawn": "legbeavers2",
+      "label": "Pele de Castor Branco Lendário"
+    },
+    {
+      "spawn": "legbeavers1",
+      "label": "Pele de Castor Cinza Lendário"
+    },
+    {
+      "spawn": "legbeawers",
+      "label": "Pele de Castor Lendário"
+    },
+    {
+      "spawn": "legbeavers3",
+      "label": "Pele de Castor Negro Lendário"
+    },
+    {
+      "spawn": "deerskin",
+      "label": "Pele de Cervo"
+    },
+    {
+      "spawn": "bucks",
+      "label": "Pele de Cervo"
+    },
+    {
+      "spawn": "legbucks2",
+      "label": "Pele de Cervo Corredor-de-Lama"
+    },
+    {
+      "spawn": "legbucks3",
+      "label": "Pele de Cervo da Neve Lendário"
+    },
+    {
+      "spawn": "legbucks",
+      "label": "Pele de Cervo Lendário"
+    },
+    {
+      "spawn": "legendbucks1",
+      "label": "Pele de Cervo Lendário Especial"
+    },
+    {
+      "spawn": "legbucks1",
+      "label": "Pele de Cervo Nobre Lendário"
+    },
+    {
+      "spawn": "legbucks4",
+      "label": "Pele de Cervo Sombrio Lendário"
+    },
+    {
+      "spawn": "wsnakeskin",
+      "label": "Pele de Cobra Dágua"
+    },
+    {
+      "spawn": "rabbits",
+      "label": "Pele de Coelho"
+    },
+    {
+      "spawn": "coyotes",
+      "label": "Pele de Coiote"
+    },
+    {
+      "spawn": "legcoyotes3",
+      "label": "Pele de Coiote Branco-Leite"
+    },
+    {
+      "spawn": "legcoyotes",
+      "label": "Pele de Coiote Lendário"
+    },
+    {
+      "spawn": "legcoyotes1",
+      "label": "Pele de Coiote Linha-Vermelha"
+    },
+    {
+      "spawn": "legcoyotes2",
+      "label": "Pele de Coiote Pata-da-Meia-Noite"
+    },
+    {
+      "spawn": "raccoons",
+      "label": "Pele de Guaxinim"
+    },
+    {
+      "spawn": "dleguans",
+      "label": "Pele de Iguana do Deserto"
+    },
+    {
+      "spawn": "gleguans",
+      "label": "Pele de Iguana Verde"
+    },
+    {
+      "spawn": "aligators",
+      "label": "Pele de Jacaré"
+    },
+    {
+      "spawn": "legaligators",
+      "label": "Pele de Jacaré Lendário"
+    },
+    {
+      "spawn": "legaligators2",
+      "label": "Pele de Jacaré Solar"
+    },
+    {
+      "spawn": "legaligators1",
+      "label": "Pele de Jacaré Teca"
+    },
+    {
+      "spawn": "asnakes",
+      "label": "Pele de Jararaca"
+    },
+    {
+      "spawn": "legboars1",
+      "label": "Pele de Javali Cogi Lendário"
+    },
+    {
+      "spawn": "legboars3",
+      "label": "Pele de Javali Icahi Lendário"
+    },
+    {
+      "spawn": "legboars",
+      "label": "Pele de Javali Lendário"
+    },
+    {
+      "spawn": "legboars2",
+      "label": "Pele de Javali Wakpa Lendário"
+    },
+    {
+      "spawn": "boaskin",
+      "label": "Pele de Jibóia"
+    },
+    {
+      "spawn": "legendsnakes",
+      "label": "Pele de Jibóia Lendária"
+    },
+    {
+      "spawn": "lizards",
+      "label": "Pele de Lagarto"
+    },
+    {
+      "spawn": "wolfpelt",
+      "label": "Pele de Lobo"
+    },
+    {
+      "spawn": "legwolfs1",
+      "label": "Pele de Lobo Emeralda"
+    },
+    {
+      "spawn": "legwolfpelt",
+      "label": "Pele de Lobo Lendário"
+    },
+    {
+      "spawn": "legwolfs2",
+      "label": "Pele de Lobo Onix"
+    },
+    {
+      "spawn": "legwolfs3",
+      "label": "Pele de Lobo Pedra-da-Lua"
+    },
+    {
+      "spawn": "panthers",
+      "label": "Pele de Pantera"
+    },
+    {
+      "spawn": "legpanthers1",
+      "label": "Pele de Pantera Caminhante"
+    },
+    {
+      "spawn": "legpanthers2",
+      "label": "Pele de Pantera Fantasma"
+    },
+    {
+      "spawn": "legpanthers3",
+      "label": "Pele de Pantera Iwakta"
+    },
+    {
+      "spawn": "pigs",
+      "label": "Pele de Porco"
+    },
+    {
+      "spawn": "pecaris",
+      "label": "Pele de Porco Selvagem"
+    },
+    {
+      "spawn": "legboars4",
+      "label": "Pele de Porco-Selvagem Lendário"
+    },
+    {
+      "spawn": "cougars",
+      "label": "Pele de Puma"
+    },
+    {
+      "spawn": "legcougars1",
+      "label": "Pele de Puma Iguga Lendário"
+    },
+    {
+      "spawn": "legcougars",
+      "label": "Pele de Puma Lendário"
+    },
+    {
+      "spawn": "legcougars2",
+      "label": "Pele de Puma Maza Lendário"
+    },
+    {
+      "spawn": "legcougars4",
+      "label": "Pele de Puma Negro Lendário"
+    },
+    {
+      "spawn": "legcougars3",
+      "label": "Pele de Puma Sapa Lendário"
+    },
+    {
+      "spawn": "foxskin",
+      "label": "Pele de Raposa"
+    },
+    {
+      "spawn": "legfoxs3",
+      "label": "Pele de Raposa Cruzada"
+    },
+    {
+      "spawn": "legfoxskin",
+      "label": "Pele de Raposa Lendária"
+    },
+    {
+      "spawn": "legfoxs2",
+      "label": "Pele de Raposa Mármore"
+    },
+    {
+      "spawn": "legfoxs1",
+      "label": "Pele de Raposa Ota Lendária"
+    },
+    {
+      "spawn": "muskrats",
+      "label": "Pele de Rato-almiscarado"
+    },
+    {
+      "spawn": "opossums",
+      "label": "Pele de Saruê"
+    },
+    {
+      "spawn": "legbisonstak",
+      "label": "Pele de Tatanka Lendário"
+    },
+    {
+      "spawn": "armadillos",
+      "label": "Pele de Tatu"
+    },
+    {
+      "spawn": "badgers",
+      "label": "Pele de texugo"
+    },
+    {
+      "spawn": "oxs",
+      "label": "Pele de Touro"
+    },
+    {
+      "spawn": "bulls",
+      "label": "Pele de Touro"
+    },
+    {
+      "spawn": "elks",
+      "label": "Pele de Uapiti"
+    },
+    {
+      "spawn": "legelks3",
+      "label": "Pele de Uapiti Inahme Lendário"
+    },
+    {
+      "spawn": "legelks1",
+      "label": "Pele de Uapiti Katata Lendário"
+    },
+    {
+      "spawn": "legelks2",
+      "label": "Pele de Uapiti Ozuya Lendário"
+    },
+    {
+      "spawn": "gbears",
+      "label": "Pele de Urso Cinzento"
+    },
+    {
+      "spawn": "legbears4",
+      "label": "Pele de Urso Espírito Dourado"
+    },
+    {
+      "spawn": "legbears3",
+      "label": "Pele de Urso Espírito-Ridgeback"
+    },
+    {
+      "spawn": "leggbears",
+      "label": "Pele de Urso Lendário"
+    },
+    {
+      "spawn": "legbears1",
+      "label": "Pele de Urso Mortal Lendário"
+    },
+    {
+      "spawn": "legbears2",
+      "label": "Pele de Urso Owiza Lendário"
+    },
+    {
+      "spawn": "bbears",
+      "label": "Pele de Urso-Negro"
+    },
+    {
+      "spawn": "cows",
+      "label": "Pele de Vaca"
+    },
+    {
+      "spawn": "eaglef",
+      "label": "Pena de Águia"
+    },
+    {
+      "spawn": "boobyf",
+      "label": "Pena de Atobá"
+    },
+    {
+      "spawn": "quailf",
+      "label": "Pena de Codorna"
+    },
+    {
+      "spawn": "rspoonf",
+      "label": "Pena de Colhereiro"
+    },
+    {
+      "spawn": "kcondorf",
+      "label": "Pena de Condor"
+    },
+    {
+      "spawn": "bbirdf",
+      "label": "Pena de Cormorão"
+    },
+    {
+      "spawn": "owlf",
+      "label": "Pena de Coruja"
+    },
+    {
+      "spawn": "ravenf",
+      "label": "Pena de Corvo"
+    },
+    {
+      "spawn": "peasantf",
+      "label": "Pena de Faisão"
+    },
+    {
+      "spawn": "seagullf",
+      "label": "Pena de Gaivota"
+    },
+    {
+      "spawn": "chickenf",
+      "label": "Pena de Galinha"
+    },
+    {
+      "spawn": "cockf",
+      "label": "Pena de Galo"
+    },
+    {
+      "spawn": "goosef",
+      "label": "Pena de Ganso"
+    },
+    {
+      "spawn": "egretf",
+      "label": "Pena de Garça"
+    },
+    {
+      "spawn": "kbirdf",
+      "label": "Pena de Garça-azul"
+    },
+    {
+      "spawn": "hawkf",
+      "label": "Pena de Gavião"
+    },
+    {
+      "spawn": "daruf",
+      "label": "Pena de Grua"
+    },
+    {
+      "spawn": "loonf",
+      "label": "Pena de Mobelha-grande"
+    },
+    {
+      "spawn": "bparrotf",
+      "label": "Pena de Papagaio"
+    },
+    {
+      "spawn": "birdfeather",
+      "label": "Pena de Pássaro"
+    },
+    {
+      "spawn": "pelicanf",
+      "label": "Pena de Pelicano"
+    },
+    {
+      "spawn": "turkeyf",
+      "label": "Pena de Peru"
+    },
+    {
+      "spawn": "prairif",
+      "label": "Pena de Tetraz"
+    },
+    {
+      "spawn": "condorf",
+      "label": "Pena de Urubu"
+    },
+    {
+      "spawn": "pepitadeouro",
+      "label": "Pepita de Ouro"
+    },
+    {
+      "spawn": "redfinpickerel_c",
+      "label": "Perca Europeia"
+    },
+    {
+      "spawn": "redfinpickerel2_c",
+      "label": "Perca Europeia Grande"
+    },
+    {
+      "spawn": "perch2_c",
+      "label": "Perca Grande"
+    },
+    {
+      "spawn": "rockbass_c",
+      "label": "Perca Rochoso"
+    },
+    {
+      "spawn": "rockbass2_c",
+      "label": "Perca Rochoso Grande"
+    },
+    {
+      "spawn": "perch_c",
+      "label": "Perch"
+    },
+    {
+      "spawn": "laudocavalaria",
+      "label": "Permissão de Porte"
+    },
+    {
+      "spawn": "magia_6",
+      "label": "Persuasão Avançada"
+    },
+    {
+      "spawn": "Peach",
+      "label": "Pêssego"
+    },
+    {
+      "spawn": "magia_185",
+      "label": "Pétalas de Fogo"
+    },
+    {
+      "spawn": "woodpeck01_c",
+      "label": "Pica-Pau"
+    },
+    {
+      "spawn": "woodpeck02_c",
+      "label": "Pica-Pau Raro"
+    },
+    {
+      "spawn": "picadinho",
+      "label": "Picadinho"
+    },
+    {
+      "spawn": "picareta",
+      "label": "Picareta"
+    },
+    {
+      "spawn": "picaretareforcada",
+      "label": "Picareta Reforçada"
+    },
+    {
+      "spawn": "picoledelimao",
+      "label": "Picole de Limão"
+    },
+    {
+      "spawn": "picoledemilhoverde",
+      "label": "Picole de Milho Verde"
+    },
+    {
+      "spawn": "picoledemorango",
+      "label": "Picolé de Morango"
+    },
+    {
+      "spawn": "picoledeuva",
+      "label": "Picole de Uva"
+    },
+    {
+      "spawn": "cedarwaxwing_c",
+      "label": "Picoteiro"
+    },
+    {
+      "spawn": "pigeon_c",
+      "label": "Pigeons"
+    },
+    {
+      "spawn": "breedpills",
+      "label": "Pílula de Reprodução"
+    },
+    {
+      "spawn": "Pepper",
+      "label": "Pimenta"
+    },
+    {
+      "spawn": "pingatemperada",
+      "label": "Pinga Temperada"
+    },
+    {
+      "spawn": "pingo",
+      "label": "Pingo"
+    },
+    {
+      "spawn": "pinoquio",
+      "label": "Pinoquio"
+    },
+    {
+      "spawn": "pintura1",
+      "label": "Pintura facial 1"
+    },
+    {
+      "spawn": "pintura2",
+      "label": "Pintura facial 2"
+    },
+    {
+      "spawn": "pintura3",
+      "label": "Pintura facial 3"
+    },
+    {
+      "spawn": "pintura4",
+      "label": "Pintura facial 4"
+    },
+    {
+      "spawn": "pintura5",
+      "label": "Pintura facial 5"
+    },
+    {
+      "spawn": "pipe",
+      "label": "Pipe"
+    },
+    {
+      "spawn": "pipocaamanteigada",
+      "label": "Pipoca Amanteigada"
+    },
+    {
+      "spawn": "conjuntopiquenique",
+      "label": "Piquenique"
+    },
+    {
+      "spawn": "WEAPON_PISTOL_M1899",
+      "label": "Pistola M1899"
+    },
+    {
+      "spawn": "WEAPON_PISTOL_MAUSER",
+      "label": "Pistola Mauser"
+    },
+    {
+      "spawn": "WEAPON_PISTOL_SEMIAUTO",
+      "label": "Pistola Semi Auto"
+    },
+    {
+      "spawn": "WEAPON_PISTOL_VOLCANIC",
+      "label": "Pistola Volcanic"
+    },
+    {
+      "spawn": "placadearma",
+      "label": "Placa de Arma"
+    },
+    {
+      "spawn": "placadevenda",
+      "label": "Placa de Venda"
+    },
+    {
+      "spawn": "podecafe",
+      "label": "Pó de café"
+    },
+    {
+      "spawn": "podepimenta",
+      "label": "Pó de Pimenta"
+    },
+    {
+      "spawn": "magia_2",
+      "label": "Poção da Cura"
+    },
+    {
+      "spawn": "magia_82",
+      "label": "Poção da Feiura"
+    },
+    {
+      "spawn": "magia_103",
+      "label": "Poção da Hipnose"
+    },
+    {
+      "spawn": "magia_116",
+      "label": "Poção da Loucura"
+    },
+    {
+      "spawn": "magia_138",
+      "label": "Poção da Loucura Simples"
+    },
+    {
+      "spawn": "magia_5",
+      "label": "Poção da Verdade"
+    },
+    {
+      "spawn": "magia_83",
+      "label": "Poção do Espião"
+    },
+    {
+      "spawn": "magia_97",
+      "label": "Poção do Esquecimento"
+    },
+    {
+      "spawn": "pocao1",
+      "label": "pocao1"
+    },
+    {
+      "spawn": "pocao101",
+      "label": "pocao101"
+    },
+    {
+      "spawn": "pocao103",
+      "label": "pocao103"
+    },
+    {
+      "spawn": "pocao104",
+      "label": "pocao104"
+    },
+    {
+      "spawn": "pocao105",
+      "label": "pocao105"
+    },
+    {
+      "spawn": "pocao106",
+      "label": "pocao106"
+    },
+    {
+      "spawn": "pocao107",
+      "label": "pocao107"
+    },
+    {
+      "spawn": "pocao109",
+      "label": "pocao109"
+    },
+    {
+      "spawn": "pocao11",
+      "label": "pocao11"
+    },
+    {
+      "spawn": "pocao110",
+      "label": "pocao110"
+    },
+    {
+      "spawn": "pocao112",
+      "label": "pocao112"
+    },
+    {
+      "spawn": "pocao113",
+      "label": "pocao113"
+    },
+    {
+      "spawn": "pocao114",
+      "label": "pocao114"
+    },
+    {
+      "spawn": "pocao115",
+      "label": "pocao115"
+    },
+    {
+      "spawn": "pocao117",
+      "label": "pocao117"
+    },
+    {
+      "spawn": "pocao118",
+      "label": "pocao118"
+    },
+    {
+      "spawn": "pocao120",
+      "label": "pocao120"
+    },
+    {
+      "spawn": "pocao122",
+      "label": "pocao122"
+    },
+    {
+      "spawn": "pocao123",
+      "label": "pocao123"
+    },
+    {
+      "spawn": "pocao125",
+      "label": "pocao125"
+    },
+    {
+      "spawn": "pocao126",
+      "label": "pocao126"
+    },
+    {
+      "spawn": "pocao130",
+      "label": "pocao130"
+    },
+    {
+      "spawn": "pocao132",
+      "label": "pocao132"
+    },
+    {
+      "spawn": "pocao15",
+      "label": "pocao15"
+    },
+    {
+      "spawn": "pocao18",
+      "label": "pocao18"
+    },
+    {
+      "spawn": "pocao27",
+      "label": "pocao27"
+    },
+    {
+      "spawn": "pocao28",
+      "label": "pocao28"
+    },
+    {
+      "spawn": "pocao29",
+      "label": "pocao29"
+    },
+    {
+      "spawn": "pocao3",
+      "label": "pocao3"
+    },
+    {
+      "spawn": "pocao30",
+      "label": "pocao30"
+    },
+    {
+      "spawn": "pocao31",
+      "label": "pocao31"
+    },
+    {
+      "spawn": "pocao34",
+      "label": "pocao34"
+    },
+    {
+      "spawn": "pocao36",
+      "label": "pocao36"
+    },
+    {
+      "spawn": "pocao38",
+      "label": "pocao38"
+    },
+    {
+      "spawn": "pocao39",
+      "label": "pocao39"
+    },
+    {
+      "spawn": "pocao4",
+      "label": "pocao4"
+    },
+    {
+      "spawn": "pocao40",
+      "label": "pocao40"
+    },
+    {
+      "spawn": "pocao46",
+      "label": "pocao46"
+    },
+    {
+      "spawn": "pocao48",
+      "label": "pocao48"
+    },
+    {
+      "spawn": "pocao49",
+      "label": "pocao49"
+    },
+    {
+      "spawn": "pocao5",
+      "label": "pocao5"
+    },
+    {
+      "spawn": "pocao50",
+      "label": "pocao50"
+    },
+    {
+      "spawn": "pocao52",
+      "label": "pocao52"
+    },
+    {
+      "spawn": "pocao53",
+      "label": "pocao53"
+    },
+    {
+      "spawn": "pocao56",
+      "label": "pocao56"
+    },
+    {
+      "spawn": "pocao58",
+      "label": "pocao58"
+    },
+    {
+      "spawn": "pocao60",
+      "label": "pocao60"
+    },
+    {
+      "spawn": "pocao61",
+      "label": "pocao61"
+    },
+    {
+      "spawn": "pocao62",
+      "label": "pocao62"
+    },
+    {
+      "spawn": "pocao64",
+      "label": "pocao64"
+    },
+    {
+      "spawn": "pocao65",
+      "label": "pocao65"
+    },
+    {
+      "spawn": "pocao66",
+      "label": "pocao66"
+    },
+    {
+      "spawn": "pocao67",
+      "label": "pocao67"
+    },
+    {
+      "spawn": "pocao68",
+      "label": "pocao68"
+    },
+    {
+      "spawn": "pocao7",
+      "label": "pocao7"
+    },
+    {
+      "spawn": "pocao70",
+      "label": "pocao70"
+    },
+    {
+      "spawn": "pocao72",
+      "label": "pocao72"
+    },
+    {
+      "spawn": "pocao79",
+      "label": "pocao79"
+    },
+    {
+      "spawn": "pocao8",
+      "label": "pocao8"
+    },
+    {
+      "spawn": "pocaoabutre",
+      "label": "pocaoabutre"
+    },
+    {
+      "spawn": "pocaodolobonegro",
+      "label": "pocaodolobonegro"
+    },
+    {
+      "spawn": "pocaoexercitoraposa",
+      "label": "pocaoexercitoraposa"
+    },
+    {
+      "spawn": "pocaokid",
+      "label": "pocaokid"
+    },
+    {
+      "spawn": "pocaonegromancia",
+      "label": "pocaonegromancia"
+    },
+    {
+      "spawn": "pocaoraposa",
+      "label": "pocaoraposa"
+    },
+    {
+      "spawn": "pocaoraposalendaria",
+      "label": "pocaoraposalendaria"
+    },
+    {
+      "spawn": "pocao_desmond",
+      "label": "pocao_desmond"
+    },
+    {
+      "spawn": "pocao_esmeralda",
+      "label": "pocao_esmeralda"
+    },
+    {
+      "spawn": "pocao_juventude",
+      "label": "pocao_juventude"
+    },
+    {
+      "spawn": "pocao_lilith",
+      "label": "pocao_lilith"
+    },
+    {
+      "spawn": "pocao_natureza",
+      "label": "pocao_natureza"
+    },
+    {
+      "spawn": "pocao_sede_positiva",
+      "label": "pocao_sede_positiva"
+    },
+    {
+      "spawn": "magia_46",
+      "label": "Poder Ancestral"
+    },
+    {
+      "spawn": "poderdesuri",
+      "label": "poderdesuri"
+    },
+    {
+      "spawn": "poderdesuri1",
+      "label": "poderdesuri1"
+    },
+    {
+      "spawn": "poderdesuri2",
+      "label": "poderdesuri2"
+    },
+    {
+      "spawn": "polenta",
+      "label": "Polenta"
+    },
+    {
+      "spawn": "club02",
+      "label": "Police Club"
+    },
+    {
+      "spawn": "polpadelaranja",
+      "label": "Polpa de Laranja"
+    },
+    {
+      "spawn": "polpadelimao",
+      "label": "Polpa de Limão"
+    },
+    {
+      "spawn": "polpademorango",
+      "label": "Polpa de Morango"
+    },
+    {
+      "spawn": "polpadeuva",
+      "label": "Polpa de Uva"
+    },
+    {
+      "spawn": "polvora",
+      "label": "Pólvora"
+    },
+    {
+      "spawn": "pomadacapilar",
+      "label": "Pomada Capilar"
+    },
+    {
+      "spawn": "pig_female",
+      "label": "Porca"
+    },
+    {
+      "spawn": "pig_male",
+      "label": "Porco"
+    },
+    {
+      "spawn": "magia_3",
+      "label": "Porta Dimensional"
+    },
+    {
+      "spawn": "magia_189",
+      "label": "Portal de Fogo Arcano"
+    },
+    {
+      "spawn": "portalanti",
+      "label": "portalanti"
+    },
+    {
+      "spawn": "portalsagrado",
+      "label": "portalsagrado"
+    },
+    {
+      "spawn": "porte_armas_doc",
+      "label": "Porte de Armas"
+    },
+    {
+      "spawn": "conjuntoprata",
+      "label": "Prata"
+    },
+    {
+      "spawn": "prego",
+      "label": "Pregos"
+    },
+    {
+      "spawn": "snaket",
+      "label": "Presa de Cobra"
+    },
+    {
+      "spawn": "coyotef",
+      "label": "Presa de Coiote"
+    },
+    {
+      "spawn": "raccoont",
+      "label": "Presa de Guaxinim"
+    },
+    {
+      "spawn": "aligatorto",
+      "label": "Presa de Jacaré"
+    },
+    {
+      "spawn": "boarmusk",
+      "label": "Presa de Javali"
+    },
+    {
+      "spawn": "wolftooth",
+      "label": "Presa de Lobo"
+    },
+    {
+      "spawn": "cougarf",
+      "label": "Presa de Puma"
+    },
+    {
+      "spawn": "foxt",
+      "label": "Presa de Raposa"
+    },
+    {
+      "spawn": "conjuntoprimavera",
+      "label": "Primavera"
+    },
+    {
+      "spawn": "club04",
+      "label": "Primitive Club"
+    },
+    {
+      "spawn": "conjuntoprincesinha",
+      "label": "Princesinha"
+    },
+    {
+      "spawn": "conjuntoprofessora",
+      "label": "Professora"
+    },
+    {
+      "spawn": "protecaoderua",
+      "label": "Proteção de Ação de Rua"
+    },
+    {
+      "spawn": "protecaofechada",
+      "label": "Proteção de Ação Fechada"
+    },
+    {
+      "spawn": "pudim",
+      "label": "Pudim"
+    },
+    {
+      "spawn": "pulmao",
+      "label": "Pulmão"
+    },
+    {
+      "spawn": "Na5",
+      "label": "Pulseira de penas"
+    },
+    {
+      "spawn": "magia_157",
+      "label": "Pulso Primordial"
+    },
+    {
+      "spawn": "magia_128",
+      "label": "Puma Ancestral"
+    },
+    {
+      "spawn": "magia_108",
+      "label": "Punho Flamejante"
+    },
+    {
+      "spawn": "conjuntoquartzo",
+      "label": "Quartzo"
+    },
+    {
+      "spawn": "queijoartesanal",
+      "label": "Queijo Artesanal"
+    },
+    {
+      "spawn": "frogbull2_c",
+      "label": "Rã-touro Envenenada"
+    },
+    {
+      "spawn": "frogbull_c",
+      "label": "Rã-touro-americana"
+    },
+    {
+      "spawn": "beavertail",
+      "label": "Rabo de Castor"
+    },
+    {
+      "spawn": "racaoequina",
+      "label": "Ração Equina"
+    },
+    {
+      "spawn": "common_portion_buffalo",
+      "label": "Ração para Búfalos"
+    },
+    {
+      "spawn": "common_portion_goat",
+      "label": "Ração para Cabras"
+    },
+    {
+      "spawn": "common_portion_cow",
+      "label": "Ração para Gados"
+    },
+    {
+      "spawn": "common_portion_chicken",
+      "label": "Ração para Galinhas"
+    },
+    {
+      "spawn": "common_portion_donkey",
+      "label": "Ração para Mulas"
+    },
+    {
+      "spawn": "common_portion_sheep",
+      "label": "Ração para Ovelhas"
+    },
+    {
+      "spawn": "petfood",
+      "label": "Ração para Pets"
+    },
+    {
+      "spawn": "common_portion_pig",
+      "label": "Ração para Porcos"
+    },
+    {
+      "spawn": "rakija",
+      "label": "Rakija"
+    },
+    {
+      "spawn": "ramen",
+      "label": "Ramén"
+    },
+    {
+      "spawn": "rapper",
+      "label": "Rapé"
+    },
+    {
+      "spawn": "raposaancestral",
+      "label": "raposaancestral"
+    },
+    {
+      "spawn": "hoe",
+      "label": "Rastelo"
+    },
+    {
+      "spawn": "magia_35",
+      "label": "Rastro Espectral"
+    },
+    {
+      "spawn": "rat_c",
+      "label": "Rato"
+    },
+    {
+      "spawn": "refeicaoocowboy",
+      "label": "Refeição Cowboy"
+    },
+    {
+      "spawn": "refrescodegroselhanegra",
+      "label": "Refresco de Groselha Negra"
+    },
+    {
+      "spawn": "wateringcan_full2",
+      "label": "Regador Cheio"
+    },
+    {
+      "spawn": "wateringcan_empty2",
+      "label": "Regador Vazio"
+    },
+    {
+      "spawn": "ReinoFeerico",
+      "label": "ReinoFeerico"
+    },
+    {
+      "spawn": "relogiodebolso",
+      "label": "Relógio de Bolso"
+    },
+    {
+      "spawn": "remedioequino",
+      "label": "Remédio Equino"
+    },
+    {
+      "spawn": "remedioparainsetos",
+      "label": "Remédio para Insetos"
+    },
+    {
+      "spawn": "petrevive",
+      "label": "Remédio para Pets"
+    },
+    {
+      "spawn": "WEAPON_REPEATER_CARBINE",
+      "label": "Repetidora Carabina"
+    },
+    {
+      "spawn": "WEAPON_REPEATER_EVANS",
+      "label": "Repetidora Evans"
+    },
+    {
+      "spawn": "WEAPON_REPEATER_HENRY",
+      "label": "Repetidora Henry"
+    },
+    {
+      "spawn": "WEAPON_REPEATER_WINCHESTER",
+      "label": "Repetidora Winchester"
+    },
+    {
+      "spawn": "magia_194",
+      "label": "Ressurreição Avançada"
+    },
+    {
+      "spawn": "revitalizadordepassaros",
+      "label": "Revitalizador de Pássaros"
+    },
+    {
+      "spawn": "seringaequina",
+      "label": "Revitalizador Equino"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_DOUBLEACTION",
+      "label": "Revólver Double Action"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_LEMAT",
+      "label": "Revólver Lemat"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_NAVY",
+      "label": "Revólver Navy"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_NAVY_CROSSOVER",
+      "label": "Revólver Navy Crossover"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_SCHOFIELD",
+      "label": "Revólver Schofield"
+    },
+    {
+      "spawn": "WEAPON_REVOLVER_CATTLEMAN",
+      "label": "Revólver Vaqueiro Mexicano"
+    },
+    {
+      "spawn": "WEAPON_SNIPERRIFLE_CARCANO",
+      "label": "Rifle Carcano"
+    },
+    {
+      "spawn": "WEAPON_RIFLE_BOLTACTION",
+      "label": "Rifle de Ferrolho"
+    },
+    {
+      "spawn": "WEAPON_SNIPERRIFLE_ROLLINGBLOCK",
+      "label": "Rifle Rolling Block"
+    },
+    {
+      "spawn": "WEAPON_RIFLE_SPRINGFIELD",
+      "label": "Rifle Springfield"
+    },
+    {
+      "spawn": "WEAPON_RIFLE_VARMINT",
+      "label": "Rifle Varmint"
+    },
+    {
+      "spawn": "Ring1",
+      "label": "Ring1"
+    },
+    {
+      "spawn": "Ring10",
+      "label": "Ring10"
+    },
+    {
+      "spawn": "Ring2",
+      "label": "Ring2"
+    },
+    {
+      "spawn": "Ring3",
+      "label": "Ring3"
+    },
+    {
+      "spawn": "Ring4",
+      "label": "Ring4"
+    },
+    {
+      "spawn": "Ring5",
+      "label": "Ring5"
+    },
+    {
+      "spawn": "Ring6",
+      "label": "Ring6"
+    },
+    {
+      "spawn": "Ring7",
+      "label": "Ring7"
+    },
+    {
+      "spawn": "Ring8",
+      "label": "Ring8"
+    },
+    {
+      "spawn": "Ring9",
+      "label": "Ring9"
+    },
+    {
+      "spawn": "lovewheelspin",
+      "label": "Roda do Amor"
+    },
+    {
+      "spawn": "rolodefilme",
+      "label": "Rolo para revelar fotos"
+    },
+    {
+      "spawn": "rosquinhas",
+      "label": "Rosquinha"
+    },
+    {
+      "spawn": "rotulo",
+      "label": "Rótulo"
+    },
+    {
+      "spawn": "roupas_nativos2",
+      "label": "Roupas Nativos 2"
+    },
+    {
+      "spawn": "rumdecalipso",
+      "label": "Rum de Calipso"
+    },
+    {
+      "spawn": "rumpirata",
+      "label": "Rum Pirata"
+    },
+    {
+      "spawn": "RunaDaBruxaria",
+      "label": "RunaDaBruxaria"
+    },
+    {
+      "spawn": "runadacobra",
+      "label": "runadacobra"
+    },
+    {
+      "spawn": "runadocorvo",
+      "label": "runadocorvo"
+    },
+    {
+      "spawn": "RunadoEterno",
+      "label": "RunadoEterno"
+    },
+    {
+      "spawn": "sabonete",
+      "label": "Sabonete"
+    },
+    {
+      "spawn": "sacadealgodao",
+      "label": "Saca de Algodão"
+    },
+    {
+      "spawn": "sacadefeijao",
+      "label": "Saca de Feijão"
+    },
+    {
+      "spawn": "sacadelimao",
+      "label": "Saca de Limão"
+    },
+    {
+      "spawn": "sacademaca",
+      "label": "Saca de Maçã"
+    },
+    {
+      "spawn": "sacademilho",
+      "label": "Saca de Milho"
+    },
+    {
+      "spawn": "sacadeuva",
+      "label": "Saca de Uva"
+    },
+    {
+      "spawn": "conjuntosafira",
+      "label": "Safira"
+    },
+    {
+      "spawn": "sal",
+      "label": "Sal"
+    },
+    {
+      "spawn": "salrefinado",
+      "label": "Sal Refinado"
+    },
+    {
+      "spawn": "saladadefruta",
+      "label": "Salada de Fruta"
+    },
+    {
+      "spawn": "salmon_c",
+      "label": "Salmão-Vermelho"
+    },
+    {
+      "spawn": "magia_31",
+      "label": "Salto Arcano"
+    },
+    {
+      "spawn": "magia_154",
+      "label": "Salto Lupino"
+    },
+    {
+      "spawn": "harmonica2",
+      "label": "Sanfona"
+    },
+    {
+      "spawn": "concertina2",
+      "label": "Sanfona Mão"
+    },
+    {
+      "spawn": "sangue_de_lobo",
+      "label": "Sangue de Lobo"
+    },
+    {
+      "spawn": "santodaime",
+      "label": "Santo Daime"
+    },
+    {
+      "spawn": "toad_c",
+      "label": "Sapo"
+    },
+    {
+      "spawn": "toaddesert_c",
+      "label": "Sapo do Deserto"
+    },
+    {
+      "spawn": "toadpoison_c",
+      "label": "Sapo Envenenado"
+    },
+    {
+      "spawn": "saque",
+      "label": "Saquê"
+    },
+    {
+      "spawn": "sebodecarneiro",
+      "label": "Sebo de Carneiro"
+    },
+    {
+      "spawn": "seda",
+      "label": "Seda"
+    },
+    {
+      "spawn": "magia_170",
+      "label": "Seguidores Brancos"
+    },
+    {
+      "spawn": "magia_180",
+      "label": "Seguidores Cinza"
+    },
+    {
+      "spawn": "magia_59",
+      "label": "Seguidores da Natureza"
+    },
+    {
+      "spawn": "magia_184",
+      "label": "Seguidores Deserto"
+    },
+    {
+      "spawn": "magia_93",
+      "label": "Seguidores Necromantes"
+    },
+    {
+      "spawn": "magia_165",
+      "label": "Seguidores Negros"
+    },
+    {
+      "spawn": "magia_175",
+      "label": "Seguidores Vermelho"
+    },
+    {
+      "spawn": "seguidoresbege",
+      "label": "seguidoresbege"
+    },
+    {
+      "spawn": "seguidoresmanchado",
+      "label": "seguidoresmanchado"
+    },
+    {
+      "spawn": "legendarysaddle",
+      "label": "Sela Lendária"
+    },
+    {
+      "spawn": "saddlestandard",
+      "label": "Sela Padrão"
+    },
+    {
+      "spawn": "selocultural",
+      "label": "Selo Cultural"
+    },
+    {
+      "spawn": "selodecera",
+      "label": "Selo de Cera"
+    },
+    {
+      "spawn": "selomapa",
+      "label": "Selo de Mapa"
+    },
+    {
+      "spawn": "Cotton_Seed",
+      "label": "Semente de Algodão"
+    },
+    {
+      "spawn": "Crows_Garlic_Seed",
+      "label": "Semente de Alho-Selvagem"
+    },
+    {
+      "spawn": "Creekplum_Seed",
+      "label": "Semente de Ameixa Silvestre"
+    },
+    {
+      "spawn": "Black_Berry_Seed",
+      "label": "Semente de Amora-Preta"
+    },
+    {
+      "spawn": "Rice_Seed",
+      "label": "Semente de Arroz"
+    },
+    {
+      "spawn": "Bamboo_Seed",
+      "label": "Semente de Bambu"
+    },
+    {
+      "spawn": "Potato_Seed",
+      "label": "Semente de Batata"
+    },
+    {
+      "spawn": "Cocoa_Seed",
+      "label": "Semente de Cacau"
+    },
+    {
+      "spawn": "Coffee_Seed",
+      "label": "Semente de Café"
+    },
+    {
+      "spawn": "Sugar_Seed",
+      "label": "Semente de Cana-de-Açúcar"
+    },
+    {
+      "spawn": "Carrots_Seed",
+      "label": "Semente de Cenoura"
+    },
+    {
+      "spawn": "Wild_Carrot_Seed",
+      "label": "Semente de Cenoura Selvagem"
+    },
+    {
+      "spawn": "Bay_Bolete_Seed",
+      "label": "Semente de Cogumelo Bay Bolete"
+    },
+    {
+      "spawn": "Rams_Head_Seed",
+      "label": "Semente de Cogumelo Cabeça de Carneiro"
+    },
+    {
+      "spawn": "Bitter_Weed_Seed",
+      "label": "Semente de Erva Amarga"
+    },
+    {
+      "spawn": "Milk_Weed_Seed",
+      "label": "Semente de Erva-Leiteira"
+    },
+    {
+      "spawn": "Beans_Seed",
+      "label": "Semente de Feijão"
+    },
+    {
+      "spawn": "Blood_Flower_Seed",
+      "label": "Semente de Flor Vermelha"
+    },
+    {
+      "spawn": "Red_Raspberry_Seed",
+      "label": "Semente de Framboesa Vermelha"
+    },
+    {
+      "spawn": "Alaskan_Ginseng_Seed",
+      "label": "Semente de Ginseng do Alaska"
+    },
+    {
+      "spawn": "Black_Currant_Seed",
+      "label": "Semente de Groselha-Preta"
+    },
+    {
+      "spawn": "Wild_Mint_Seed",
+      "label": "Semente de Hortelã Selvagem"
+    },
+    {
+      "spawn": "Orange_Seed",
+      "label": "Semente de Laranja"
+    },
+    {
+      "spawn": "Lemon_Seed",
+      "label": "Semente de Limão"
+    },
+    {
+      "spawn": "Flax_Seed",
+      "label": "Semente de Linhaça"
+    },
+    {
+      "spawn": "Apple_Seed",
+      "label": "Semente de Maçã"
+    },
+    {
+      "spawn": "Choc_Daisy_Seed",
+      "label": "Semente de Margarida Chocolate"
+    },
+    {
+      "spawn": "Yarrow_Seed",
+      "label": "Semente de Mil-Folhas"
+    },
+    {
+      "spawn": "Corn_Seed",
+      "label": "Semente de Milho"
+    },
+    {
+      "spawn": "Evergreen_Huckleberry_Seed",
+      "label": "Semente de Mirtilo Silvestre"
+    },
+    {
+      "spawn": "Oregano_Seed",
+      "label": "Semente de Orégano"
+    },
+    {
+      "spawn": "Peach_Seed",
+      "label": "Semente de Pêssego"
+    },
+    {
+      "spawn": "Pepper_Seed",
+      "label": "Semente de Pimenta"
+    },
+    {
+      "spawn": "Indian_Tobacco_Seed",
+      "label": "Semente de Tabaco-Indiano"
+    },
+    {
+      "spawn": "Tomato_Seed",
+      "label": "Semente de Tomate"
+    },
+    {
+      "spawn": "Wheat_Seed",
+      "label": "Semente de Trigo"
+    },
+    {
+      "spawn": "Grape_Seed",
+      "label": "Semente de Uva"
+    },
+    {
+      "spawn": "American_Ginseng_Seed",
+      "label": "Semente Ginseng Americano"
+    },
+    {
+      "spawn": "seringadevidro",
+      "label": "Seringa de Vidro"
+    },
+    {
+      "spawn": "syringe",
+      "label": "Seringa Médica"
+    },
+    {
+      "spawn": "magia_43",
+      "label": "Serpens Illusions"
+    },
+    {
+      "spawn": "serragem",
+      "label": "Serragem"
+    },
+    {
+      "spawn": "shield07",
+      "label": "Shield of Bone"
+    },
+    {
+      "spawn": "shield02",
+      "label": "Shield of Demon"
+    },
+    {
+      "spawn": "shield03",
+      "label": "Shield of Dragon"
+    },
+    {
+      "spawn": "shield04",
+      "label": "Shield of Dwarf"
+    },
+    {
+      "spawn": "shield01",
+      "label": "Shield of God"
+    },
+    {
+      "spawn": "shield05",
+      "label": "Shield of Viking"
+    },
+    {
+      "spawn": "shield06",
+      "label": "Shield of Viking"
+    },
+    {
+      "spawn": "WEAPON_SHOTGUN_DOUBLEBARREL",
+      "label": "Shotgun de Cano Duplo"
+    },
+    {
+      "spawn": "WEAPON_SHOTGUN_SAWEDOFF",
+      "label": "Shotgun Sawed-Off"
+    },
+    {
+      "spawn": "magia_11",
+      "label": "Sinfomancia"
+    },
+    {
+      "spawn": "magia_12",
+      "label": "Sinfomancia Avançada"
+    },
+    {
+      "spawn": "sinfomanciaarea",
+      "label": "sinfomanciaarea"
+    },
+    {
+      "spawn": "hammer02",
+      "label": "Sledge Hammer"
+    },
+    {
+      "spawn": "slidedepistola",
+      "label": "Slide de Pistola"
+    },
+    {
+      "spawn": "sodaartesanal",
+      "label": "Soda Artesanal"
+    },
+    {
+      "spawn": "sombragourmet",
+      "label": "Sombra Gourmet"
+    },
+    {
+      "spawn": "sonhodecreme",
+      "label": "Sonho de Creme"
+    },
+    {
+      "spawn": "sopadecarne",
+      "label": "Sopa de Carne"
+    },
+    {
+      "spawn": "sopadelegumes",
+      "label": "Sopa de Legumes"
+    },
+    {
+      "spawn": "sopadelentilhas",
+      "label": "Sopa de Lentilhas"
+    },
+    {
+      "spawn": "magia_15",
+      "label": "Sopro Verdejante"
+    },
+    {
+      "spawn": "sorvetedamary",
+      "label": "Sorvete da Mary"
+    },
+    {
+      "spawn": "sorvetedecasquinha",
+      "label": "Sorvete de Casquinha"
+    },
+    {
+      "spawn": "strudeldemaca",
+      "label": "Strudel de Maçã"
+    },
+    {
+      "spawn": "sucodeacerola",
+      "label": "Suco de Acerola"
+    },
+    {
+      "spawn": "sucodeameixa",
+      "label": "Suco de Ameixa"
+    },
+    {
+      "spawn": "sucodeamora",
+      "label": "Suco de Amora"
+    },
+    {
+      "spawn": "sucodecenoura",
+      "label": "Suco de Cenoura"
+    },
+    {
+      "spawn": "sucodeframboesa",
+      "label": "Suco de Framboesa"
+    },
+    {
+      "spawn": "sucodelaranja",
+      "label": "Suco de Laranja"
+    },
+    {
+      "spawn": "sucodemaca",
+      "label": "Suco de Maçã"
+    },
+    {
+      "spawn": "sucodeuva",
+      "label": "Suco de Uva"
+    },
+    {
+      "spawn": "sucoverde",
+      "label": "Suco Verde"
+    },
+    {
+      "spawn": "superboost",
+      "label": "Super Boost Equino"
+    },
+    {
+      "spawn": "magia_48",
+      "label": "Sussurro das Viúvas"
+    },
+    {
+      "spawn": "sword05",
+      "label": "Sword of Bone"
+    },
+    {
+      "spawn": "sword02",
+      "label": "Sword of Demon"
+    },
+    {
+      "spawn": "sword01",
+      "label": "Sword of God"
+    },
+    {
+      "spawn": "saber03",
+      "label": "Sword of Pirate"
+    },
+    {
+      "spawn": "sword03",
+      "label": "Sword of Warrior"
+    },
+    {
+      "spawn": "saber02",
+      "label": "Sword of Warrior"
+    },
+    {
+      "spawn": "Indian_Tobacco",
+      "label": "Tabaco Indiano"
+    },
+    {
+      "spawn": "tabuabruta",
+      "label": "Tábua Bruta"
+    },
+    {
+      "spawn": "tabualeve",
+      "label": "Tabua Leve"
+    },
+    {
+      "spawn": "tacos",
+      "label": "Tacos"
+    },
+    {
+      "spawn": "tadalafila",
+      "label": "Tadalafila"
+    },
+    {
+      "spawn": "tala",
+      "label": "Tala"
+    },
+    {
+      "spawn": "tampadegarrafa",
+      "label": "Tampa de Garrafa"
+    },
+    {
+      "spawn": "taruba",
+      "label": "Taruba"
+    },
+    {
+      "spawn": "taurina",
+      "label": "Taurina"
+    },
+    {
+      "spawn": "magia_188",
+      "label": "Teleporte"
+    },
+    {
+      "spawn": "magia_36",
+      "label": "Teleporte Avançado"
+    },
+    {
+      "spawn": "teleportInstituto",
+      "label": "teleportInstituto"
+    },
+    {
+      "spawn": "teleportInstituto2",
+      "label": "teleportInstituto2"
+    },
+    {
+      "spawn": "telescopio",
+      "label": "telescopio"
+    },
+    {
+      "spawn": "temaki",
+      "label": "Temaki"
+    },
+    {
+      "spawn": "temperofino",
+      "label": "Tempero Fino"
+    },
+    {
+      "spawn": "temperorustico",
+      "label": "Tempero Rústico"
+    },
+    {
+      "spawn": "tequila",
+      "label": "Tequila"
+    },
+    {
+      "spawn": "conjuntotessalia",
+      "label": "Tessália"
+    },
+    {
+      "spawn": "teste06",
+      "label": "teste06"
+    },
+    {
+      "spawn": "teste07",
+      "label": "teste07"
+    },
+    {
+      "spawn": "tiariadearvore_by_lilica",
+      "label": "Tiara de Árvore"
+    },
+    {
+      "spawn": "tiariadegalho_by_lilica",
+      "label": "Tiara de Rena"
+    },
+    {
+      "spawn": "tinta",
+      "label": "Tinta"
+    },
+    {
+      "spawn": "toalha",
+      "label": "Toalha"
+    },
+    {
+      "spawn": "WEAPON_MELEE_TORCH",
+      "label": "Tocha"
+    },
+    {
+      "spawn": "horsetorch",
+      "label": "Tocha de Cavalo"
+    },
+    {
+      "spawn": "WEAPON_THROWN_TOMAHAWK",
+      "label": "Tomahawk"
+    },
+    {
+      "spawn": "tomahwaknativo_by_lilica",
+      "label": "Tomahawk Sagrado"
+    },
+    {
+      "spawn": "Tomato",
+      "label": "Tomate"
+    },
+    {
+      "spawn": "magia_68",
+      "label": "Toque de Fogo"
+    },
+    {
+      "spawn": "torademadeira",
+      "label": "Tora de Madeira"
+    },
+    {
+      "spawn": "robin_c",
+      "label": "Tordo-americano"
+    },
+    {
+      "spawn": "tortademaca",
+      "label": "torta de Maçã"
+    },
+    {
+      "spawn": "totemlendario",
+      "label": "Totem Lendário"
+    },
+    {
+      "spawn": "cow_male",
+      "label": "Touro"
+    },
+    {
+      "spawn": "outfit",
+      "label": "Traje de Roupa"
+    },
+    {
+      "spawn": "transformacaodemongirl",
+      "label": "Transformação da Demônia"
+    },
+    {
+      "spawn": "transformacaodemon",
+      "label": "Transformação do Demônio"
+    },
+    {
+      "spawn": "magia_196",
+      "label": "Transformação em Coruja"
+    },
+    {
+      "spawn": "magia_147",
+      "label": "Transmutação da Pantera Sombria"
+    },
+    {
+      "spawn": "magia_152",
+      "label": "Transmutação da Pomba"
+    },
+    {
+      "spawn": "transmutacaodiplomata",
+      "label": "Transmutação Diplomata"
+    },
+    {
+      "spawn": "magia_153",
+      "label": "Transmutação do Abutre"
+    },
+    {
+      "spawn": "magia_148",
+      "label": "Transmutação do Cavalo Lendário"
+    },
+    {
+      "spawn": "magia_140",
+      "label": "Transmutação do Husky"
+    },
+    {
+      "spawn": "magia_151",
+      "label": "Transmutação do Jacaré Lendário"
+    },
+    {
+      "spawn": "magia_121",
+      "label": "Trasmutação da Águia"
+    },
+    {
+      "spawn": "pocao142",
+      "label": "Trasmutação da Arara"
+    },
+    {
+      "spawn": "magia_112",
+      "label": "Trasmutação da Arvore"
+    },
+    {
+      "spawn": "magia_129",
+      "label": "Trasmutação da Cobra"
+    },
+    {
+      "spawn": "magia_130",
+      "label": "Trasmutação da Galinha"
+    },
+    {
+      "spawn": "magia_145",
+      "label": "Trasmutação da Onça"
+    },
+    {
+      "spawn": "magia_101",
+      "label": "Trasmutação da Pantera"
+    },
+    {
+      "spawn": "magia_123",
+      "label": "Trasmutação da Panterinha"
+    },
+    {
+      "spawn": "magia_137",
+      "label": "Trasmutação da Panterinha"
+    },
+    {
+      "spawn": "magia_102",
+      "label": "Trasmutação da Puma"
+    },
+    {
+      "spawn": "magia_122",
+      "label": "Trasmutação da Raposa"
+    },
+    {
+      "spawn": "magia_146",
+      "label": "Trasmutação da Raposinha"
+    },
+    {
+      "spawn": "magia_119",
+      "label": "Trasmutação da Ratazana"
+    },
+    {
+      "spawn": "magia_73",
+      "label": "Trasmutação da Vampira"
+    },
+    {
+      "spawn": "magia_127",
+      "label": "Trasmutação do Alce"
+    },
+    {
+      "spawn": "magia_132",
+      "label": "Trasmutação do Bigua"
+    },
+    {
+      "spawn": "magia_96",
+      "label": "Trasmutação do Cachorro"
+    },
+    {
+      "spawn": "magia_104",
+      "label": "Trasmutação do Cavalo"
+    },
+    {
+      "spawn": "magia_56",
+      "label": "Trasmutação do Corvo"
+    },
+    {
+      "spawn": "magia_105",
+      "label": "Trasmutação do Crocodilo"
+    },
+    {
+      "spawn": "magia_135",
+      "label": "Trasmutação do Egret"
+    },
+    {
+      "spawn": "magia_98",
+      "label": "Trasmutação do Gato"
+    },
+    {
+      "spawn": "magia_120",
+      "label": "Trasmutação do Javali"
+    },
+    {
+      "spawn": "magia_107",
+      "label": "Trasmutação do Leão"
+    },
+    {
+      "spawn": "magia_76",
+      "label": "Trasmutação do Morcego"
+    },
+    {
+      "spawn": "magia_74",
+      "label": "Trasmutação do Morto Vivo"
+    },
+    {
+      "spawn": "magia_126",
+      "label": "Trasmutação do Papagaio"
+    },
+    {
+      "spawn": "magia_124",
+      "label": "Trasmutação do Patinho"
+    },
+    {
+      "spawn": "magia_134",
+      "label": "Trasmutação do Pato"
+    },
+    {
+      "spawn": "magia_106",
+      "label": "Trasmutação do Pelicano"
+    },
+    {
+      "spawn": "magia_92",
+      "label": "Trasmutação do Pica-Pau"
+    },
+    {
+      "spawn": "magia_100",
+      "label": "Trasmutação do Rato"
+    },
+    {
+      "spawn": "magia_91",
+      "label": "Trasmutação do Uapiti"
+    },
+    {
+      "spawn": "magia_149",
+      "label": "Trasmutação do Uapiti Pequeno"
+    },
+    {
+      "spawn": "magia_99",
+      "label": "Trasmutação do Urso Negro"
+    },
+    {
+      "spawn": "magia_72",
+      "label": "Trasmutação do Vampiro"
+    },
+    {
+      "spawn": "magia_125",
+      "label": "Trasmutação do Veado"
+    },
+    {
+      "spawn": "magia_200",
+      "label": "Trasmutação Leão negro"
+    },
+    {
+      "spawn": "magia_143",
+      "label": "Travessura Dançante"
+    },
+    {
+      "spawn": "magia_65",
+      "label": "Travessura Divina"
+    },
+    {
+      "spawn": "magia_70",
+      "label": "Travessura Simples"
+    },
+    {
+      "spawn": "magia_58",
+      "label": "Travesurra Dançante Avançada"
+    },
+    {
+      "spawn": "trembolona",
+      "label": "Trembolona"
+    },
+    {
+      "spawn": "tremzinho_by_lilica",
+      "label": "tremzinho_by_lilica"
+    },
+    {
+      "spawn": "magia_186",
+      "label": "Tributo da Dor"
+    },
+    {
+      "spawn": "Wheat",
+      "label": "Trigo"
+    },
+    {
+      "spawn": "yeast2",
+      "label": "Trompete"
+    },
+    {
+      "spawn": "trufainicial",
+      "label": "Trufa de Chocolate"
+    },
+    {
+      "spawn": "steelheadt_c",
+      "label": "Truta-arco-íris"
+    },
+    {
+      "spawn": "turfa",
+      "label": "Turfa"
+    },
+    {
+      "spawn": "magia_41",
+      "label": "Uivo do Lobo"
+    },
+    {
+      "spawn": "magia_86",
+      "label": "Último Suspiro"
+    },
+    {
+      "spawn": "upgradedobarco",
+      "label": "Upgrade de Barco"
+    },
+    {
+      "spawn": "ursoanceestral",
+      "label": "ursoanceestral"
+    },
+    {
+      "spawn": "urso_branco",
+      "label": "urso_branco"
+    },
+    {
+      "spawn": "Grape",
+      "label": "Uva"
+    },
+    {
+      "spawn": "cow_female",
+      "label": "Vaca"
+    },
+    {
+      "spawn": "magia_81",
+      "label": "Vampiro Ancestral"
+    },
+    {
+      "spawn": "conjuntovaqueira",
+      "label": "Vaqueira"
+    },
+    {
+      "spawn": "WEAPON_FISHINGROD",
+      "label": "Vara de Pescar"
+    },
+    {
+      "spawn": "magia_54",
+      "label": "Velocidade Vampirica"
+    },
+    {
+      "spawn": "venenomancia3",
+      "label": "venenomancia3"
+    },
+    {
+      "spawn": "conjuntoverao",
+      "label": "Verão"
+    },
+    {
+      "spawn": "veridiano1",
+      "label": "veridiano1"
+    },
+    {
+      "spawn": "veridiano2",
+      "label": "veridiano2"
+    },
+    {
+      "spawn": "veridiano3",
+      "label": "veridiano3"
+    },
+    {
+      "spawn": "veridiano4",
+      "label": "veridiano4"
+    },
+    {
+      "spawn": "veridiano5",
+      "label": "veridiano5"
+    },
+    {
+      "spawn": "veridiano6",
+      "label": "veridiano6"
+    },
+    {
+      "spawn": "veridiano7",
+      "label": "veridiano7"
+    },
+    {
+      "spawn": "verniz",
+      "label": "Verniz"
+    },
+    {
+      "spawn": "vertebras",
+      "label": "Vértebras"
+    },
+    {
+      "spawn": "magia_199",
+      "label": "Véu da Invisibilidade "
+    },
+    {
+      "spawn": "magia_10",
+      "label": "Véu Nebuloso "
+    },
+    {
+      "spawn": "vigademadeira",
+      "label": "Viga de Madeira"
+    },
+    {
+      "spawn": "vigilante1",
+      "label": "vigilante1"
+    },
+    {
+      "spawn": "vigilante2",
+      "label": "vigilante2"
+    },
+    {
+      "spawn": "vigilante3",
+      "label": "vigilante3"
+    },
+    {
+      "spawn": "conjuntovinho",
+      "label": "Vinho"
+    },
+    {
+      "spawn": "vinholuadesangue",
+      "label": "Vinho Lua de Sangue"
+    },
+    {
+      "spawn": "vinhotinto",
+      "label": "Vinho Tinto"
+    },
+    {
+      "spawn": "guitar2",
+      "label": "Violão"
+    },
+    {
+      "spawn": "fiddle",
+      "label": "Violino"
+    },
+    {
+      "spawn": "magia_191",
+      "label": "Vislumbre do Vazio"
+    },
+    {
+      "spawn": "vitaminadeframboesa",
+      "label": "Vitamina de Framboesa"
+    },
+    {
+      "spawn": "vitaminadepessego",
+      "label": "Vitamina de Pêssego"
+    },
+    {
+      "spawn": "vitaminadeuva",
+      "label": "Vitamina de Uva"
+    },
+    {
+      "spawn": "vitrola2",
+      "label": "Vitrola"
+    },
+    {
+      "spawn": "vodka",
+      "label": "Vodka"
+    },
+    {
+      "spawn": "whisky",
+      "label": "Whisky"
+    },
+    {
+      "spawn": "conjuntowidow",
+      "label": "Widow"
+    },
+    {
+      "spawn": "club03",
+      "label": "Wooden Club"
+    },
+    {
+      "spawn": "stake01",
+      "label": "Wooden Stake"
+    },
+    {
+      "spawn": "conjuntoxadrez",
+      "label": "Xadrez"
+    },
+    {
+      "spawn": "xama",
+      "label": "Xamã"
+    },
+    {
+      "spawn": "xicaradeouro",
+      "label": "Xicara de Ouro"
+    },
+    {
+      "spawn": "Xmas5",
+      "label": "Xmas5"
+    },
+    {
+      "spawn": "conjuntozebra",
+      "label": "Zebra"
+    }
+  ]
+}
